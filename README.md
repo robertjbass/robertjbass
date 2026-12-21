@@ -84,8 +84,6 @@ _Packages I maintain on <a href="https://www.npmjs.com/~bobdotjs">npm</a>_
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/activity-graph.svg" alt="Contribution activity over the last 31 days" width="840" />
-
 </div>
 
 Mostly TypeScript and Node.js - React, Next.js, Vue, Nuxt, Tailwind, PayloadCMS on the front, PostgreSQL, MySQL, and SQLite behind it, shipped on AWS and Vercel. C# was my first language, and Go, Rust, and Zig are where I spend my curiosity budget.
@@ -204,7 +202,6 @@ _Open source projects I contribute to_
 
 ## Archived Projects
 
-- [DebtOS](https://coda.io/@narro/debtos-screenshots) - SaaS startup for Accounts Receivable Management Automation (2019 - 2022) • 2020 Pioneer Startup Competition Winner
 - [Project NextApp](https://projectnext.app) - A hub for programmers to grow and learn together
 
 ---
@@ -218,7 +215,7 @@ _Open source projects I contribute to_
   <a href="https://twitter.com/bobdotjs" target="blank">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
-  <a href="https://linkedin.com/in/bbass9490" target="blank">
+  <a href="https://linkedin.com/in/robertjbass" target="blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://ourpassion.dev" target="blank">

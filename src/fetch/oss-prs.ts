@@ -10,7 +10,8 @@ const RECENT_TITLE_LIMIT = 3
 const DAILY_WINDOW_DAYS = 90
 const MS_PER_DAY = 86_400_000
 const PAGE_SIZE = 100
-const MAX_PAGES = 5
+/** GitHub search serves at most 1,000 results per query. */
+const MAX_PAGES = 10
 
 export type OssPrRepo = {
   repo: string

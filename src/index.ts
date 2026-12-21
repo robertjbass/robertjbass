@@ -1,6 +1,7 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { basename, dirname, resolve } from 'node:path'
 import { renderActivityGraph } from './cards/activity-graph.ts'
+import { renderContributionGrid } from './cards/contribution-grid.ts'
 import { renderEngineRoster } from './cards/engine-roster.ts'
 import { renderHeader } from './cards/header.ts'
 import { renderLanguages } from './cards/languages.ts'
@@ -89,6 +90,7 @@ export type CardRenderer = {
 export const CARD_RENDERERS: CardRenderer[] = [
   { fileName: 'header.svg', render: () => renderHeader() },
   { fileName: 'streak-status.svg', render: renderStreakStatus },
+  { fileName: 'contribution-grid.svg', render: renderContributionGrid },
   { fileName: 'stats.svg', render: renderStats },
   { fileName: 'milestones.svg', render: renderMilestones },
   { fileName: 'npm-downloads.svg', render: renderNpmDownloads },

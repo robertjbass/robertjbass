@@ -9,6 +9,16 @@ export const COLORS = {
   down: '#f85149',
 } as const
 
+export const CONTRIBUTION_COLORS = {
+  NONE: '#161b22',
+  FIRST_QUARTILE: '#0e4429',
+  SECOND_QUARTILE: '#006d32',
+  THIRD_QUARTILE: '#26a641',
+  FOURTH_QUARTILE: '#39d353',
+} as const
+
+export const CONTRIBUTION_CELL_RADIUS = 2
+
 export type ColorToken = keyof typeof COLORS
 
 export const FONTS = {

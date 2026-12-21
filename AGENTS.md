@@ -28,12 +28,15 @@ There is no build step. TypeScript runs directly through `tsx`, and imports carr
 
 ## Cards
 
+**Preserve the GitHub contribution grid during refactors.** Keep the past year of daily squares visible near the top of `README.md`, with weeks as columns, Sunday through Saturday as rows, and GitHub's contribution levels in green. Keep the data fetch, renderer registration, and README image together. Verify the generated grid and its README link after changes. The streak and 31-day activity chart do not replace this calendar.
+
 Registered in `CARD_RENDERERS` in `src/index.ts` and written to `output/`:
 
 | File | Width | Renderer |
 | --- | --- | --- |
 | `header.svg` | 840 | `renderHeader` (data-free, animated typing intro) |
 | `streak-status.svg` | 840 | `renderStreakStatus` |
+| `contribution-grid.svg` | 840 | `renderContributionGrid` |
 | `stats.svg` | 410 | `renderStats` |
 | `milestones.svg` | 410 | `renderMilestones` |
 | `npm-downloads.svg` | 840 | `renderNpmDownloads` |
@@ -43,6 +46,8 @@ Registered in `CARD_RENDERERS` in `src/index.ts` and written to `output/`:
 | `activity-graph.svg` | 840 | `renderActivityGraph` |
 
 `src/cards/repo-pin.ts` is the exception: `renderAllRepoPins` returns one `{ fileName, svg }` per featured repo, written as `pin-<repo>.svg`. The featured list lives in `FEATURED_REPOS` in `src/fetch/github.ts`; adding a repo there adds a pin, and the README must be updated to reference it.
+
+`src/cards/engine-icons.ts` holds the engine marks the roster draws, ported from `components/icons/db-icons.tsx` in the layerbase repo. A registry engine with no entry there falls back to a green dot; add its mark when a new engine ships.
 
 ## Adding or Changing a Card
 

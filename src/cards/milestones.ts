@@ -26,9 +26,12 @@ const SEPARATOR_OFFSET_Y = 43
 const CARD_BOTTOM_PADDING = 22
 const MIN_BAR_WIDTH = 2
 
-const STREAK_TARGET_DAYS = 365
-const DOWNLOAD_TARGET = 100_000
-const REPO_TARGET = 300
+const STREAK_TARGETS = [30, 100, 365, 500, 730, 1000, 1500, 2000, 3000]
+const DOWNLOAD_TARGETS = [
+  1_000, 5_000, 10_000, 25_000, 50_000, 100_000, 250_000, 500_000, 1_000_000,
+  2_500_000, 5_000_000, 10_000_000,
+]
+const REPO_TARGETS = [50, 100, 250, 500, 750, 1000, 1500, 2000]
 const IMMINENT_PROGRESS = 0.8
 const MS_PER_DAY = 86_400_000
 
@@ -115,7 +118,11 @@ function streakMilestone(options: {
 }): Milestone | null {
   const { github, today } = options
   if (!github || github.currentStreakDays <= 0) return null
-  if (github.currentStreakDays >= STREAK_TARGET_DAYS) return null
+  const target = nextTarget({
+    value: github.currentStreakDays,
+    ladder: STREAK_TARGETS,
+  })
+  if (!target) return null
 
   const streakStart = github.streakStartDate
     ? parseIsoDate(github.streakStartDate)
@@ -125,26 +132,23 @@ function streakMilestone(options: {
 
   const detailParts: string[] = []
   if (streakStart) {
-    const target = addDays({
-      date: streakStart,
-      days: STREAK_TARGET_DAYS - 1,
-    })
-    detailParts.push(formatDate(target))
+    const targetDate = addDays({ date: streakStart, days: target - 1 })
+    detailParts.push(formatDate(targetDate))
     if (today) {
-      detailParts.push(`${daysBetween({ from: today, to: target })} days away`)
+      detailParts.push(
+        `${daysBetween({ from: today, to: targetDate })} days away`,
+      )
     }
   }
   if (detailParts.length === 0) {
-    detailParts.push(
-      `${STREAK_TARGET_DAYS - github.currentStreakDays} days to go`,
-    )
+    detailParts.push(`${target - github.currentStreakDays} days to go`)
   }
 
   return {
-    label: `${STREAK_TARGET_DAYS}-day streak`,
+    label: `${formatNumber(target)}-day streak`,
     detail: detailParts.join(' · '),
-    progressText: `${formatNumber(github.currentStreakDays)} / ${STREAK_TARGET_DAYS}`,
-    progress: github.currentStreakDays / STREAK_TARGET_DAYS,
+    progressText: `${formatNumber(github.currentStreakDays)} / ${formatNumber(target)}`,
+    progress: github.currentStreakDays / target,
   }
 }
 
@@ -153,11 +157,16 @@ function downloadMilestone(options: {
   today: Date | null
 }): Milestone | null {
   const { npm, today } = options
-  if (!npm || npm.totalAllTime >= DOWNLOAD_TARGET) return null
+  if (!npm) return null
+  const target = nextTarget({
+    value: npm.totalAllTime,
+    ladder: DOWNLOAD_TARGETS,
+  })
+  if (!target) return null
 
   const velocityPerDay =
     npm.windowDays > 0 ? npm.totalLast90Days / npm.windowDays : 0
-  const remaining = DOWNLOAD_TARGET - npm.totalAllTime
+  const remaining = target - npm.totalAllTime
 
   const detailParts: string[] = []
   if (velocityPerDay > 0) {
@@ -175,10 +184,10 @@ function downloadMilestone(options: {
   }
 
   return {
-    label: `${formatNumber(DOWNLOAD_TARGET, { compact: true })} npm downloads`,
+    label: `${formatNumber(target, { compact: true })} npm downloads`,
     detail: detailParts.join(' · '),
-    progressText: `${formatNumber(npm.totalAllTime, { compact: true })} / ${formatNumber(DOWNLOAD_TARGET, { compact: true })}`,
-    progress: npm.totalAllTime / DOWNLOAD_TARGET,
+    progressText: `${formatNumber(npm.totalAllTime, { compact: true })} / ${formatNumber(target, { compact: true })}`,
+    progress: npm.totalAllTime / target,
   }
 }
 
@@ -189,15 +198,16 @@ function repoMilestone(options: {
   if (!github) return null
 
   const repoCount = github.totalRepoCount
-  if (repoCount >= REPO_TARGET) return null
+  const target = nextTarget({ value: repoCount, ladder: REPO_TARGETS })
+  if (!target) return null
 
-  const remaining = REPO_TARGET - repoCount
+  const remaining = target - repoCount
 
   return {
-    label: `${REPO_TARGET} repositories`,
+    label: `${formatNumber(target)} repositories`,
     detail: `${formatNumber(remaining)} to go · ${formatNumber(github.publicRepoCount)} public`,
-    progressText: `${formatNumber(repoCount)} / ${REPO_TARGET}`,
-    progress: repoCount / REPO_TARGET,
+    progressText: `${formatNumber(repoCount)} / ${formatNumber(target)}`,
+    progress: repoCount / target,
   }
 }
 
@@ -276,6 +286,14 @@ function renderRow(options: {
   }
 
   return parts.filter(Boolean).join('\n')
+}
+
+/** The first rung above `value`, so a passed milestone hands off to the next. */
+function nextTarget(options: {
+  value: number
+  ladder: number[]
+}): number | null {
+  return options.ladder.find((target) => target > options.value) ?? null
 }
 
 function clamp(options: { value: number; min: number; max: number }): number {

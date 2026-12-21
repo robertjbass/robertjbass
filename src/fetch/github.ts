@@ -90,6 +90,12 @@ export async function githubGraphql<T>(request: GraphqlRequest): Promise<T> {
 export type ContributionDay = {
   date: string
   count: number
+  level:
+    | 'NONE'
+    | 'FIRST_QUARTILE'
+    | 'SECOND_QUARTILE'
+    | 'THIRD_QUARTILE'
+    | 'FOURTH_QUARTILE'
 }
 
 export type LanguageUsage = {
@@ -229,7 +235,13 @@ function resolveCalendarYears(createdAt: string): number {
 
 type CalendarWindow = {
   totalContributions: number
-  weeks: { contributionDays: { date: string; contributionCount: number }[] }[]
+  weeks: {
+    contributionDays: {
+      date: string
+      contributionCount: number
+      contributionLevel: ContributionDay['level']
+    }[]
+  }[]
 }
 
 type CalendarResult = {
@@ -259,7 +271,7 @@ async function fetchContributionCalendar(options: {
                 contributionCalendar {
                   totalContributions
                   weeks {
-                    contributionDays { date contributionCount }
+                    contributionDays { date contributionCount contributionLevel }
                   }
                 }
               }
@@ -277,19 +289,23 @@ async function fetchContributionCalendar(options: {
   )
 
   const todayIso = toIsoDate(today)
-  const byDate = new Map<string, number>()
+  const byDate = new Map<string, ContributionDay>()
   for (const window of windows) {
     for (const week of window.weeks) {
       for (const day of week.contributionDays) {
         if (day.date > todayIso) continue
-        byDate.set(day.date, day.contributionCount)
+        byDate.set(day.date, {
+          date: day.date,
+          count: day.contributionCount,
+          level: day.contributionLevel,
+        })
       }
     }
   }
 
-  const days = [...byDate.entries()]
-    .sort(([left], [right]) => left.localeCompare(right))
-    .map(([date, count]) => ({ date, count }))
+  const days = [...byDate.values()].sort((left, right) =>
+    left.date.localeCompare(right.date),
+  )
 
   return {
     days,

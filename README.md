@@ -2,13 +2,14 @@
 
 <img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/header.svg" alt="Hi, I'm Bob Bass" width="840" />
 
-**Head of Engineering @ Efficient App · Founder of Layerbase**
-
-🦬🗽 WNY → 🌉 SF → 🤠 ATX
+**Engineering @ Efficient App**<br />
+**Founder @ Layerbase**
 
 <br />
 
 <img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/streak-status.svg" alt="Commit uptime" width="840" />
+
+<img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/contribution-grid.svg" alt="GitHub contribution calendar for the past year, one square per day" width="840" />
 
 <table>
   <tr>

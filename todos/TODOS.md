@@ -24,7 +24,7 @@
 
 - [ ] Contribution history for repo-count velocity so the "300 repositories" milestone can project a date instead of showing "N to go"
 - [ ] Widen the npm download window: the point endpoint clamps ranges to ~18 months, so older packages (ask-chat, nodepm-ui, lpgp) are undercounted in the all-time total
-- [ ] Backfill the full trailing 365 days of daily counts so the uptime figure on `streak-status.svg` is provable rather than "1 logged incident"
+- [ ] Backfill the full trailing 365 days of daily counts so the uptime figure on `header.svg` is provable rather than "1 logged incident"
 
 ### Cards
 

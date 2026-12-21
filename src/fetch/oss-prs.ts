@@ -7,6 +7,8 @@ const EXCLUDED_REPOS = new Set([
   'm-oniqu3/finest-and-co',
 ])
 const RECENT_TITLE_LIMIT = 3
+const DAILY_WINDOW_DAYS = 90
+const MS_PER_DAY = 86_400_000
 const PAGE_SIZE = 100
 const MAX_PAGES = 5
 
@@ -21,6 +23,13 @@ export type OssPrData = {
   totalMergedPrs: number
   repoCount: number
   repos: OssPrRepo[]
+  /** Merges per day over the trailing window; days without one are omitted. */
+  dailyMerged?: OssDailyMerged[]
+}
+
+export type OssDailyMerged = {
+  day: string
+  count: number
 }
 
 type SearchItem = {
@@ -72,7 +81,25 @@ export async function fetchOssPrs(): Promise<OssPrData> {
     totalMergedPrs: repos.reduce((sum, entry) => sum + entry.prCount, 0),
     repoCount: repos.length,
     repos,
+    dailyMerged: countDailyMerges([...byRepo.values()].flat()),
   }
+}
+
+function countDailyMerges(items: SearchItem[]): OssDailyMerged[] {
+  const windowStart = new Date(
+    Date.now() - (DAILY_WINDOW_DAYS - 1) * MS_PER_DAY,
+  )
+    .toISOString()
+    .slice(0, 10)
+  const counts = new Map<string, number>()
+  for (const item of items) {
+    const day = item.closed_at?.slice(0, 10)
+    if (!day || day < windowStart) continue
+    counts.set(day, (counts.get(day) ?? 0) + 1)
+  }
+  return [...counts.entries()]
+    .map(([day, count]) => ({ day, count }))
+    .sort((left, right) => left.day.localeCompare(right.day))
 }
 
 async function runSearch(query: string): Promise<SearchItem[]> {

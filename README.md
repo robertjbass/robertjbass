@@ -10,6 +10,8 @@
 
 <img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/streak-status.svg" alt="Commit uptime" width="840" />
 
+<img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/contribution-grid.svg" alt="GitHub contribution calendar for the past year, one square per day" width="840" />
+
 <table>
   <tr>
     <td valign="top">

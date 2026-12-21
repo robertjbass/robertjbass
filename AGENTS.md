@@ -28,12 +28,15 @@ There is no build step. TypeScript runs directly through `tsx`, and imports carr
 
 ## Cards
 
+**Preserve the GitHub contribution grid during refactors.** Keep the past year of daily squares visible near the top of `README.md`, with weeks as columns, Sunday through Saturday as rows, and GitHub's contribution levels in green. Keep the data fetch, renderer registration, and README image together. Verify the generated grid and its README link after changes. The streak and 31-day activity chart do not replace this calendar.
+
 Registered in `CARD_RENDERERS` in `src/index.ts` and written to `output/`:
 
 | File | Width | Renderer |
 | --- | --- | --- |
 | `header.svg` | 840 | `renderHeader` (data-free, animated typing intro) |
 | `streak-status.svg` | 840 | `renderStreakStatus` |
+| `contribution-grid.svg` | 840 | `renderContributionGrid` |
 | `stats.svg` | 410 | `renderStats` |
 | `milestones.svg` | 410 | `renderMilestones` |
 | `npm-downloads.svg` | 840 | `renderNpmDownloads` |

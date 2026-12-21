@@ -32,6 +32,7 @@ _Every database in seconds - the database management platform for developers_
 
 <a href="https://layerbase.com">Layerbase</a> is a database management ecosystem supporting 20+ engines (PostgreSQL, MySQL, SQLite, MongoDB, Redis, DuckDB, ClickHouse, and more) across CLI, desktop, and cloud. Native binaries, no containers, no runtimes.
 
+- **<a href="https://github.com/Layerbase-LLC/layerbase-cli">Layerbase CLI</a>** - One CLI for local and cloud databases: build locally with SpinDB, promote to Layerbase Cloud with your data
 - **<a href="https://github.com/robertjbass/spindb">SpinDB</a>** - CLI database package manager replacing Docker, Homebrew, and DBngin for local development
 - **<a href="https://layerbase.com/desktop">Layerbase Desktop</a>** - Cross-platform database IDE for macOS, Windows, and Linux with visual management and query editing
 - **<a href="https://layerbase.com">Layerbase Cloud</a>** - Serverless platform for instant database instances
@@ -46,6 +47,12 @@ _Every database in seconds - the database management platform for developers_
     <td valign="top">
       <a href="https://github.com/robertjbass/hostdb"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-hostdb.svg" alt="hostdb" width="410" /></a>
     </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://github.com/Layerbase-LLC/layerbase-cli"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-layerbase-cli.svg" alt="Layerbase-LLC/layerbase-cli" width="410" /></a>
+    </td>
+    <td valign="top"></td>
   </tr>
 </table>
 
@@ -99,7 +106,7 @@ _My open source projects_
 <table>
   <tr>
     <td valign="top">
-      <a href="https://github.com/robertjbass/hackerlab"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-hackerlab.svg" alt="hackerlab" width="410" /></a>
+      <a href="https://github.com/robertjbass/layerplay"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-layerplay.svg" alt="layerplay" width="410" /></a>
     </td>
     <td valign="top">
       <a href="https://github.com/robertjbass/dotport"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-dotport.svg" alt="dotport" width="410" /></a>

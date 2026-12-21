@@ -102,30 +102,8 @@ _My open source projects_
       <a href="https://github.com/robertjbass/layerplay"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-layerplay.svg" alt="layerplay" width="410" /></a>
     </td>
     <td valign="top">
-      <a href="https://github.com/robertjbass/dotport"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-dotport.svg" alt="dotport" width="410" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/robertjbass/nodepm-ui"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-nodepm-ui.svg" alt="nodepm-ui" width="410" /></a>
-    </td>
-    <td valign="top">
       <a href="https://github.com/robertjbass/lpgp"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-lpgp.svg" alt="lpgp" width="410" /></a>
     </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/robertjbass/ask-chat"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-ask-chat.svg" alt="ask-chat" width="410" /></a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/robertjbass/hey-chatgpt"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-hey-chatgpt.svg" alt="hey-chatgpt" width="410" /></a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://github.com/robertjbass/gh-data-scraper"><img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/pin-gh-data-scraper.svg" alt="gh-data-scraper" width="410" /></a>
-    </td>
-    <td valign="top"></td>
   </tr>
 </table>
 

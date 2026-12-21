@@ -2,9 +2,8 @@
 
 <img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/header.svg" alt="Hi, I'm Bob Bass" width="840" />
 
-**Head of Engineering @ Efficient App · Founder of Layerbase**
-
-🦬🗽 WNY → 🌉 SF → 🤠 ATX
+**Engineering @ Efficient App**<br />
+**Founder @ Layerbase**
 
 <br />
 

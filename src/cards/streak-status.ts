@@ -9,12 +9,11 @@ import {
   cardFrame,
   escapeXml,
   formatNumber,
-  resolveColor,
   separator,
   svgText,
 } from '../theme.ts'
 
-const CARD_HEIGHT = 200
+const CARD_HEIGHT = 146
 const DEGRADED_CARD_HEIGHT = 104
 
 const STATUS_DOT_X = CARD_PADDING_X + 7
@@ -23,17 +22,9 @@ const STATUS_DOT_RADIUS = 5
 const STATUS_BASELINE_Y = 67
 const STATUS_TEXT_X = CARD_PADDING_X + 24
 
-const TICK_COUNT = 90
-const TICK_WIDTH = 6
-const TICK_HEIGHT = 26
-const TICK_RADIUS = 2
-const TICK_TOP_Y = 86
-const TICK_MIN_OPACITY = 0.5
-
-const AXIS_BASELINE_Y = 128
-const FOOTER_SEPARATOR_Y = 142
-const FOOTER_BASELINE_Y = 164
-const PROGRESS_TRACK_Y = 176
+const FOOTER_SEPARATOR_Y = 88
+const FOOTER_BASELINE_Y = 110
+const PROGRESS_TRACK_Y = 122
 const PROGRESS_TRACK_HEIGHT = 4
 const PROGRESS_TRACK_RADIUS = 2
 
@@ -41,8 +32,6 @@ const UPTIME_WINDOW_DAYS = 365
 const FULL_YEAR_DAYS = 365
 const MS_PER_DAY = 86_400_000
 const PULSE_DURATION = '2.6s'
-
-const UNKNOWN_OPACITY = 0.2
 
 const MONTH_LABELS = [
   'Jan',
@@ -62,12 +51,6 @@ const MONTH_LABELS = [
 /** `pending` is today before its first commit lands; it is not a miss yet. */
 type DayState = 'up' | 'down' | 'pending' | 'unknown'
 
-type Tick = {
-  date: string
-  state: DayState
-  count: number | null
-}
-
 type Incident = {
   date: string
   daysAgo: number
@@ -75,7 +58,6 @@ type Incident = {
 
 type RecordStreak = {
   days: number
-  endDate: string | null
   ongoing: boolean
 }
 
@@ -83,7 +65,6 @@ type StreakStatusModel = {
   status: 'operational' | 'incident'
   streakDays: number
   record: RecordStreak | null
-  ticks: Tick[]
   uptimeRatio: number
   /** Days in the uptime window that actually carry a contribution count. */
   measuredDays: number
@@ -102,7 +83,6 @@ export function renderStreakStatus(data: ProfileData): string {
     streakDays: github.currentStreakDays,
     lastZeroDate: github.lastZeroDate,
     longestStreakDays: github.longestStreakDays,
-    longestStreakEndDate: github.longestStreakEndDate,
     generatedAt: data.generatedAt,
   })
 
@@ -112,6 +92,7 @@ export function renderStreakStatus(data: ProfileData): string {
     renderStatusLine({
       status: model.status,
       streakDays: model.streakDays,
+      record: model.record,
       lastIncident: model.lastIncident,
     }),
     renderUptimeReadout({
@@ -119,11 +100,8 @@ export function renderStreakStatus(data: ProfileData): string {
       incidentCount: model.incidentCount,
       measuredDays: model.measuredDays,
     }),
-    renderTicks({ ticks: model.ticks, innerWidth }),
-    renderAxis({ innerWidth, days: model.ticks.length }),
     separator({ y: FOOTER_SEPARATOR_Y, width: innerWidth }),
     renderIncidentLine({ incident: model.lastIncident }),
-    renderRecordLine({ record: model.record }),
     renderProgressLabel({
       streakDays: model.streakDays,
       remainingDays: model.remainingDays,
@@ -189,9 +167,10 @@ function renderStatusDot(options: {
 function renderStatusLine(options: {
   status: StreakStatusModel['status']
   streakDays: number
+  record: RecordStreak | null
   lastIncident: Incident | null
 }): string {
-  const { status, streakDays, lastIncident } = options
+  const { status, streakDays, record, lastIncident } = options
   const summary = `font-size="${FONT_SIZE.summary}"`
   const content =
     status === 'incident'
@@ -205,6 +184,7 @@ function renderStatusLine(options: {
           `<tspan dx="9" ${summary} opacity="0.5">·</tspan>`,
           `<tspan dx="9" font-family="${FONTS.mono}" ${summary} font-weight="600" fill="${COLORS.value}">${escapeXml(formatNumber(streakDays))} days</tspan>`,
           `<tspan ${summary}> without a missed commit</tspan>`,
+          renderRecordSpans({ record, summary }),
         ].join('')
 
   return svgText({
@@ -214,6 +194,19 @@ function renderStatusLine(options: {
     size: FONT_SIZE.value,
     raw: true,
   })
+}
+
+function renderRecordSpans(options: {
+  record: RecordStreak | null
+  summary: string
+}): string {
+  const { record, summary } = options
+  if (!record || record.days <= 0) return ''
+
+  const label = record.ongoing
+    ? `<tspan dx="9" ${summary} fill="${COLORS.healthy}">all-time record</tspan>`
+    : `<tspan dx="9" ${summary}>record ${escapeXml(formatNumber(record.days))} days</tspan>`
+  return `<tspan dx="9" ${summary} opacity="0.5">·</tspan>${label}`
 }
 
 function resetLabel(incident: Incident | null): string {
@@ -246,85 +239,6 @@ function renderUptimeReadout(options: {
   })
 }
 
-function renderTicks(options: { ticks: Tick[]; innerWidth: number }): string {
-  const { ticks, innerWidth } = options
-  const pitch = (innerWidth - TICK_WIDTH) / Math.max(1, ticks.length - 1)
-  const peak = ticks.reduce(
-    (highest, tick) => Math.max(highest, tick.count ?? 0),
-    0,
-  )
-  const lastIndex = ticks.length - 1
-
-  return ticks
-    .map((tick, index) => {
-      const x = CARD_PADDING_X + index * pitch
-      const attributes = [
-        `x="${round(x)}"`,
-        `y="${TICK_TOP_Y}"`,
-        `width="${TICK_WIDTH}"`,
-        `height="${TICK_HEIGHT}"`,
-        `rx="${TICK_RADIUS}"`,
-        `fill="${tickFill(tick)}"`,
-        `opacity="${tickOpacity({ tick, peak })}"`,
-      ]
-      const isToday = index === lastIndex && tick.state === 'up'
-      const animation = isToday
-        ? `<animate attributeName="opacity" values="1;0.45;1" dur="${PULSE_DURATION}" repeatCount="indefinite" />`
-        : ''
-      return animation
-        ? `<rect ${attributes.join(' ')}>${animation}</rect>`
-        : `<rect ${attributes.join(' ')} />`
-    })
-    .join('\n')
-}
-
-function tickFill(tick: Tick): string {
-  if (tick.state === 'down') return COLORS.down
-  if (tick.state === 'up') return COLORS.healthy
-  return resolveColor('body')
-}
-
-function tickOpacity(options: { tick: Tick; peak: number }): number {
-  const { tick, peak } = options
-  if (tick.state === 'unknown' || tick.state === 'pending') {
-    return UNKNOWN_OPACITY
-  }
-  if (tick.state === 'down') return 0.85
-  if (tick.count === null || peak <= 0) return 0.8
-  const share = Math.min(1, tick.count / peak)
-  return round(TICK_MIN_OPACITY + (1 - TICK_MIN_OPACITY) * share)
-}
-
-function renderAxis(options: { innerWidth: number; days: number }): string {
-  return [
-    svgText({
-      content: `${options.days} days ago`,
-      x: CARD_PADDING_X,
-      y: AXIS_BASELINE_Y,
-      size: FONT_SIZE.label,
-      font: 'mono',
-      opacity: 0.6,
-    }),
-    svgText({
-      content: 'daily commit activity',
-      x: CARD_PADDING_X + options.innerWidth / 2,
-      y: AXIS_BASELINE_Y,
-      size: FONT_SIZE.label,
-      anchor: 'middle',
-      opacity: 0.45,
-    }),
-    svgText({
-      content: 'today',
-      x: CARD_WIDTH.FULL - CARD_PADDING_X,
-      y: AXIS_BASELINE_Y,
-      size: FONT_SIZE.label,
-      font: 'mono',
-      anchor: 'end',
-      opacity: 0.6,
-    }),
-  ].join('\n')
-}
-
 function renderIncidentLine(options: { incident: Incident | null }): string {
   const { incident } = options
   if (!incident) {
@@ -348,37 +262,6 @@ function renderIncidentLine(options: { incident: Incident | null }): string {
     x: CARD_PADDING_X,
     y: FOOTER_BASELINE_Y,
     size: FONT_SIZE.summary,
-    raw: true,
-  })
-}
-
-function renderRecordLine(options: { record: RecordStreak | null }): string {
-  const { record } = options
-  if (!record || record.days <= 0) return ''
-
-  const qualifier = record.ongoing
-    ? 'ongoing'
-    : record.endDate
-      ? formatMonthYear(record.endDate)
-      : null
-  const content = [
-    `<tspan>record </tspan>`,
-    `<tspan font-weight="600" fill="${COLORS.value}">${escapeXml(formatNumber(record.days))} days</tspan>`,
-    ...(qualifier
-      ? [
-          `<tspan dx="10" opacity="0.5">·</tspan>`,
-          `<tspan dx="10" fill="${record.ongoing ? COLORS.healthy : resolveColor('body')}">${escapeXml(qualifier)}</tspan>`,
-        ]
-      : []),
-  ].join('')
-
-  return svgText({
-    content,
-    x: CARD_WIDTH.FULL / 2,
-    y: FOOTER_BASELINE_Y,
-    size: FONT_SIZE.body,
-    font: 'mono',
-    anchor: 'middle',
     raw: true,
   })
 }
@@ -430,7 +313,6 @@ function buildModel(options: {
   streakDays: number
   lastZeroDate: string | null
   longestStreakDays: number
-  longestStreakEndDate: string | null
   generatedAt: string
 }): StreakStatusModel {
   const {
@@ -438,7 +320,6 @@ function buildModel(options: {
     streakDays,
     lastZeroDate,
     longestStreakDays,
-    longestStreakEndDate,
     generatedAt,
   } = options
 
@@ -446,13 +327,6 @@ function buildModel(options: {
   const counts = new Map(dailyCounts.map((day) => [day.date, day.count]))
   const resolve = (date: string): DayState =>
     resolveDayState({ date, counts, today })
-
-  const tickCount = Math.max(1, Math.min(TICK_COUNT, dailyCounts.length))
-  const ticks = buildWindow({ today, days: tickCount }).map((date) => ({
-    date,
-    state: resolve(date),
-    count: counts.get(date) ?? null,
-  }))
 
   const uptimeWindow = buildWindow({ today, days: UPTIME_WINDOW_DAYS })
     .map(resolve)
@@ -470,11 +344,9 @@ function buildModel(options: {
       longestStreakDays > 0
         ? {
             days: longestStreakDays,
-            endDate: longestStreakEndDate,
             ongoing: streakDays > 0 && streakDays >= longestStreakDays,
           }
         : null,
-    ticks,
     uptimeRatio:
       measuredDays > 0 ? (measuredDays - missedDays) / measuredDays : 1,
     measuredDays,
@@ -533,12 +405,6 @@ function formatLongDate(date: string): string {
   const parsed = parseIsoDate(date)
   const month = MONTH_LABELS[parsed.getUTCMonth()] ?? ''
   return `${month} ${parsed.getUTCDate()}, ${parsed.getUTCFullYear()}`
-}
-
-function formatMonthYear(date: string): string {
-  const parsed = parseIsoDate(date)
-  const month = MONTH_LABELS[parsed.getUTCMonth()] ?? ''
-  return `${month} ${parsed.getUTCFullYear()}`
 }
 
 function formatShortDate(date: string): string {

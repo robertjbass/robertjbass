@@ -7,6 +7,8 @@ const EARLIEST_DOWNLOAD_DAY = '2015-01-10'
 /** Two empty chunks back to back means the package predates nothing further. */
 const EMPTY_CHUNK_LIMIT = 2
 const MS_PER_DAY = 86_400_000
+const RATE_LIMIT_RETRIES = 4
+const RATE_LIMIT_BASE_DELAY_MS = 2_000
 
 const PACKAGES = [
   'spindb',
@@ -48,24 +50,23 @@ export async function fetchNpmData(): Promise<NpmData> {
     days: -(VELOCITY_WINDOW_DAYS - 1),
   })
 
-  const packages = await Promise.all(
-    PACKAGES.map(async (name) => {
-      const history = await fetchPackageHistory({ name, today })
-      const allTime = sumDownloads(history)
-      const last90Days = sumDownloads(
-        history.filter((entry) => entry.day >= windowStart),
-      )
-      const dailyAverage = last90Days / VELOCITY_WINDOW_DAYS
+  const packages: NpmPackageDownloads[] = []
+  for (const name of PACKAGES) {
+    const history = await fetchPackageHistory({ name, today })
+    const allTime = sumDownloads(history)
+    const last90Days = sumDownloads(
+      history.filter((entry) => entry.day >= windowStart),
+    )
+    const dailyAverage = last90Days / VELOCITY_WINDOW_DAYS
 
-      return {
-        name,
-        allTime,
-        last90Days,
-        dailyAverage: Math.round(dailyAverage * 10) / 10,
-        projectedYear: Math.round(dailyAverage * 365),
-      }
-    }),
-  )
+    packages.push({
+      name,
+      allTime,
+      last90Days,
+      dailyAverage: Math.round(dailyAverage * 10) / 10,
+      projectedYear: Math.round(dailyAverage * 365),
+    })
+  }
 
   const sorted = [...packages].sort(
     (left, right) => right.allTime - left.allTime,
@@ -124,11 +125,14 @@ async function fetchDownloadRange(options: {
   const { name, start, end } = options
   const url = `${DOWNLOADS_RANGE_URL}/${start}:${end}/${name}`
 
-  const response = await fetch(url, {
-    headers: { 'user-agent': 'robertjbass-profile' },
-  })
+  const response = await fetchWithBackoff(url)
 
   if (response.status === 404) return []
+  if (response.status === 429) {
+    throw new Error(
+      `npm downloads still rate limited for ${name} after ${RATE_LIMIT_RETRIES} retries. Re-run later or trim PACKAGES in src/fetch/npm.ts.`,
+    )
+  }
   if (!response.ok) {
     throw new Error(
       `npm downloads ${response.status} for ${name}. Verify the package name is published: https://www.npmjs.com/package/${name}`,
@@ -146,6 +150,24 @@ async function fetchDownloadRange(options: {
   }
 
   return payload.downloads ?? []
+}
+
+async function fetchWithBackoff(url: string): Promise<Response> {
+  for (let attempt = 0; ; attempt += 1) {
+    const response = await fetch(url, {
+      headers: { 'user-agent': 'robertjbass-profile' },
+    })
+    if (response.status !== 429 || attempt >= RATE_LIMIT_RETRIES) {
+      return response
+    }
+
+    const retryAfterSeconds = Number(response.headers.get('retry-after'))
+    const delayMs =
+      Number.isFinite(retryAfterSeconds) && retryAfterSeconds > 0
+        ? retryAfterSeconds * 1000
+        : RATE_LIMIT_BASE_DELAY_MS * 2 ** attempt
+    await new Promise((resolve) => setTimeout(resolve, delayMs))
+  }
 }
 
 function sumDownloads(entries: DailyDownload[]): number {

@@ -13,10 +13,11 @@ import {
   type ColorToken,
 } from '../theme.ts'
 
+const NAME_LINE = "Hi, I'm Bob Bass"
+
 const TYPED_LINES = [
-  "Hi, I'm Bob Bass",
-  'Head of Engineering @ Efficient App',
-  'Founder of Layerbase',
+  'Engineering @ Efficient App',
+  'Founder @ Layerbase',
   'I really, really love databases',
   'TypeScript enthusiast',
 ]
@@ -35,23 +36,25 @@ const SUBTITLE_SEGMENTS: {
 
 const CARD_HEIGHT = 164
 const KICKER_RULE_Y = TITLE_BASELINE_Y + 12
-const HERO_BASELINE_Y = 98
-const HERO_SIZE = FONT_SIZE.hero + 4
-const SUBTITLE_BASELINE_Y = 136
+const NAME_BASELINE_Y = 84
+const NAME_SIZE = FONT_SIZE.hero + 4
+const TYPED_BASELINE_Y = 114
+const TYPED_SIZE = FONT_SIZE.value
+const SUBTITLE_BASELINE_Y = 144
 const KICKER_LABEL = 'whoami'
 const KICKER_META = '@robertjbass'
 const MONO_WIDTH_RATIO = 0.605
-const CARET_WIDTH = 12
-const CARET_HEIGHT = 27
-const CARET_GAP = 4
+const CARET_WIDTH = 8
+const CARET_HEIGHT = 17
+const CARET_GAP = 3
 const CARET_BLINK_SECONDS = 1.05
 const TYPE_STEP_SECONDS = 0.075
 const HOLD_SECONDS = 1.5
 const DELETE_STEP_SECONDS = 0.035
 const DELETE_CHARS_PER_STEP = 3
 const CLEAR_SECONDS = 0.32
-const SHUTTER_TOP_Y = 60
-const SHUTTER_HEIGHT = 54
+const SHUTTER_TOP_Y = TYPED_BASELINE_Y - 16
+const SHUTTER_HEIGHT = 22
 
 type TypingFrame = {
   seconds: number
@@ -100,6 +103,15 @@ export function renderHeader(): string {
       opacity: 0.65,
     }),
     separator({ y: KICKER_RULE_Y, x: CARD_PADDING_X, width: contentWidth }),
+    svgText({
+      content: NAME_LINE,
+      x: CARD_PADDING_X,
+      y: NAME_BASELINE_Y,
+      fill: 'accent',
+      size: NAME_SIZE,
+      font: 'mono',
+      weight: 700,
+    }),
     renderTypedLines({ timeline, keyTimes }),
     renderShutter({ timeline, keyTimes }),
     renderCaret({ timeline, keyTimes }),
@@ -152,11 +164,11 @@ function renderTypedLines(options: {
     svgText({
       content: line,
       x: CARD_PADDING_X,
-      y: HERO_BASELINE_Y,
-      fill: 'accent',
-      size: HERO_SIZE,
+      y: TYPED_BASELINE_Y,
+      fill: 'value',
+      size: TYPED_SIZE,
       font: 'mono',
-      weight: 700,
+      weight: 500,
       opacity: lineIndex === 0 ? 1 : 0,
       children: renderVisibilityAnimation({ timeline, keyTimes, lineIndex }),
     }),
@@ -209,7 +221,7 @@ function renderCaret(options: {
   )
 
   return [
-    `<rect x="${round(restingCaretEdge() + CARET_GAP, 2)}" y="${HERO_BASELINE_Y - CARET_HEIGHT + 2}" width="${CARET_WIDTH}" height="${CARET_HEIGHT}" rx="2" fill="${COLORS.accentAlt}" opacity="0.85">`,
+    `<rect x="${round(restingCaretEdge() + CARET_GAP, 2)}" y="${TYPED_BASELINE_Y - CARET_HEIGHT + 3}" width="${CARET_WIDTH}" height="${CARET_HEIGHT}" rx="2" fill="${COLORS.accentAlt}" opacity="0.85">`,
     discreteAnimation({
       attributeName: 'x',
       values: positions,
@@ -278,7 +290,7 @@ function discreteAnimation(options: {
 }
 
 function typedWidth(charCount: number): number {
-  return charCount * HERO_SIZE * MONO_WIDTH_RATIO
+  return charCount * TYPED_SIZE * MONO_WIDTH_RATIO
 }
 
 /** Where the caret sits in renderers that ignore SMIL: first line fully typed. */
@@ -295,5 +307,5 @@ function buildAriaLabel(): string {
   const subtitle = SUBTITLE_SEGMENTS.map((segment) => segment.text.trim())
     .filter(Boolean)
     .join(' ')
-  return `${TYPED_LINES.join('. ')}. ${subtitle}`
+  return `${[NAME_LINE, ...TYPED_LINES].join('. ')}. ${subtitle}`
 }

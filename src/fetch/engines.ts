@@ -2,6 +2,9 @@ const PRIMARY_URL = 'https://registry.layerbase.host/releases.json'
 const FALLBACK_URL =
   'https://raw.githubusercontent.com/robertjbass/hostdb/main/releases.json'
 
+/** Packages that ship as another engine's backend, not as engines of their own. */
+const BACKEND_PACKAGES = new Set(['postgresql-documentdb'])
+
 export type EngineRelease = {
   name: string
   /** Highest stable version, falling back to the highest prerelease. */
@@ -41,6 +44,7 @@ export async function fetchEnginesData(): Promise<EnginesData> {
   const databases = manifest.databases ?? {}
 
   const engines: EngineRelease[] = Object.entries(databases)
+    .filter(([name]) => !BACKEND_PACKAGES.has(name))
     .map(([name, versions]) => {
       const entries = Object.entries(versions)
       const ordered = entries

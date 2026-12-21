@@ -47,6 +47,8 @@ Registered in `CARD_RENDERERS` in `src/index.ts` and written to `output/`:
 
 `src/cards/repo-pin.ts` is the exception: `renderAllRepoPins` returns one `{ fileName, svg }` per featured repo, written as `pin-<repo>.svg`. The featured list lives in `FEATURED_REPOS` in `src/fetch/github.ts`; adding a repo there adds a pin, and the README must be updated to reference it.
 
+`src/cards/engine-icons.ts` holds the engine marks the roster draws, ported from `components/icons/db-icons.tsx` in the layerbase repo. A registry engine with no entry there falls back to a green dot; add its mark when a new engine ships.
+
 ## Adding or Changing a Card
 
 1. Create `src/cards/<card-name>.ts` exporting a single pure `render*(data: ProfileData): string`.

@@ -2,14 +2,12 @@ import type { ProfileData } from '../index.ts'
 import {
   CARD_PADDING_X,
   CARD_WIDTH,
-  COLORS,
   FONT_SIZE,
   TITLE_BASELINE_Y,
   cardFrame,
   formatNumber,
   separator,
   svgText,
-  type ColorToken,
 } from '../theme.ts'
 
 const CARD_TITLE = 'stats'
@@ -19,9 +17,6 @@ const ROW_HEIGHT_WITH_NOTE = 50
 const ROW_VALUE_BASELINE = 22
 const ROW_NOTE_BASELINE = 38
 const CARD_BOTTOM_PADDING = 8
-const MONO_WIDTH_RATIO = 0.6
-const LIVE_DOT_RADIUS = 3.5
-const LIVE_DOT_GAP = 11
 const MONTH_LABELS = [
   'Jan',
   'Feb',
@@ -41,8 +36,6 @@ type StatRow = {
   label: string
   value: string
   note?: string
-  valueColor?: ColorToken
-  live?: boolean
 }
 
 export function renderStats(data: ProfileData): string {
@@ -76,14 +69,25 @@ function buildRows(options: {
 }): StatRow[] {
   const { github } = options
 
+  const busiest = busiestDay({ github })
+
   return [
     {
       label: 'contributions',
-      value: formatNumber(github.totalContributionsPastYear, {
+      value: formatNumber(github.totalContributionsAllTime, {
         compact: true,
       }),
-      note: 'past year · incl. private work',
+      note: 'all time · incl. private work',
     },
+    ...(busiest
+      ? [
+          {
+            label: 'busiest day',
+            value: formatNumber(busiest.count),
+            note: `past year · ${formatIsoDate(busiest.date)}`,
+          },
+        ]
+      : []),
     {
       label: 'repositories',
       value: formatNumber(github.totalRepoCount),
@@ -93,14 +97,22 @@ function buildRows(options: {
       label: 'followers',
       value: formatNumber(github.followers),
     },
-    {
-      label: 'current streak',
-      value: `${formatNumber(github.currentStreakDays)} days`,
-      note: streakNote({ startDate: github.streakStartDate }),
-      valueColor: 'healthy',
-      live: github.currentStreakDays > 0,
-    },
   ]
+}
+
+function busiestDay(options: {
+  github: NonNullable<ProfileData['github']>
+}): { date: string; count: number } | null {
+  const peak = options.github.dailyCounts.reduce<{
+    date: string
+    count: number
+  } | null>((best, day) => (day.count > (best?.count ?? 0) ? day : best), null)
+  return peak ? { date: peak.date, count: peak.count } : null
+}
+
+function formatIsoDate(value: string): string {
+  const [year, month, day] = value.split('-')
+  return `${MONTH_LABELS[Number(month) - 1] ?? ''} ${Number(day)}, ${year}`
 }
 
 function renderRow(options: {
@@ -123,21 +135,13 @@ function renderRow(options: {
       content: row.value,
       x: valueRight,
       y: baseline,
-      fill: row.valueColor ?? 'value',
+      fill: 'value',
       size: FONT_SIZE.value,
       font: 'mono',
       weight: 600,
       anchor: 'end',
     }),
   ]
-
-  if (row.live) {
-    const dotX =
-      valueRight - monoTextWidth(row.value, FONT_SIZE.value) - LIVE_DOT_GAP
-    parts.push(
-      renderLiveDot({ x: dotX, y: baseline - FONT_SIZE.value / 2 + 2 }),
-    )
-  }
 
   if (row.note) {
     parts.push(
@@ -155,15 +159,6 @@ function renderRow(options: {
   return parts.join('\n')
 }
 
-function renderLiveDot(options: { x: number; y: number }): string {
-  const { x, y } = options
-  return [
-    `<circle cx="${round(x)}" cy="${round(y)}" r="${LIVE_DOT_RADIUS}" fill="${COLORS.healthy}">`,
-    '<animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite" />',
-    '</circle>',
-  ].join('')
-}
-
 function repoNote(options: {
   github: NonNullable<ProfileData['github']>
 }): string {
@@ -174,28 +169,6 @@ function repoNote(options: {
     `${formatNumber(privateCount)} private`,
     `${formatNumber(github.layerbaseRepoCount)} org`,
   ].join(' · ')
-}
-
-function streakNote(options: { startDate: string | null }): string | undefined {
-  const { startDate } = options
-  const formatted = formatIsoDate(startDate)
-  return formatted ? `unbroken since ${formatted}` : undefined
-}
-
-function formatIsoDate(value: string | null): string | null {
-  if (!value) return null
-  const [year, month, day] = value.split('-')
-  const monthLabel = MONTH_LABELS[Number(month) - 1]
-  if (!year || !monthLabel || !day) return null
-  return `${monthLabel} ${Number(day)}, ${year}`
-}
-
-function monoTextWidth(text: string, size: number): number {
-  return text.length * size * MONO_WIDTH_RATIO
-}
-
-function round(value: number): number {
-  return Math.round(value * 100) / 100
 }
 
 function buildAriaLabel(options: { rows: StatRow[] }): string {

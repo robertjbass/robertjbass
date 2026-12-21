@@ -1,5 +1,6 @@
 import type { ProfileData } from '../index.ts'
 import type { EngineRelease, EnginesData } from '../fetch/engines.ts'
+import { ENGINE_ICONS } from './engine-icons.ts'
 import {
   BODY_START_Y,
   CARD_PADDING_X,
@@ -38,7 +39,10 @@ const CHIP_FILL_OPACITY = 0.05
 const CHIP_STROKE_OPACITY = 0.16
 const INDICATOR_OFFSET_X = 11
 const INDICATOR_RADIUS = 3
-const NAME_OFFSET_X = 22
+const ICON_SIZE = 14
+const ICON_OFFSET_X = 8
+const ICON_OPACITY = 0.9
+const NAME_OFFSET_X = 29
 const TEXT_BASELINE_OFFSET_Y = 17
 const VERSION_INSET_X = 10
 const VERSION_MAX_LENGTH = 12
@@ -63,7 +67,6 @@ const ENGINE_LABELS: Record<string, string> = {
   mongodb: 'MongoDB',
   mysql: 'MySQL',
   postgresql: 'PostgreSQL',
-  'postgresql-documentdb': 'DocumentDB',
   qdrant: 'Qdrant',
   questdb: 'QuestDB',
   redis: 'Redis',
@@ -129,7 +132,7 @@ function renderChip(options: { engine: EngineRelease; index: number }): string {
 
   return [
     `<rect x="${round(x)}" y="${y}" width="${round(CHIP_WIDTH)}" height="${CHIP_HEIGHT}" rx="${CHIP_RADIUS}" fill="${COLORS.body}" fill-opacity="${CHIP_FILL_OPACITY}" stroke="${COLORS.accentAlt}" stroke-opacity="${CHIP_STROKE_OPACITY}" stroke-width="1" />`,
-    `<circle cx="${round(x + INDICATOR_OFFSET_X)}" cy="${y + CHIP_HEIGHT / 2}" r="${INDICATOR_RADIUS}" fill="${COLORS.healthy}" />`,
+    renderEngineMark({ name: engine.name, x, y }),
     svgText({
       content: engineLabel(engine.name),
       x: round(x + NAME_OFFSET_X),
@@ -152,6 +155,21 @@ function renderChip(options: { engine: EngineRelease; index: number }): string {
       opacity: 0.85,
     }),
   ].join('\n')
+}
+
+function renderEngineMark(options: {
+  name: string
+  x: number
+  y: number
+}): string {
+  const { name, x, y } = options
+  const icon = ENGINE_ICONS[name]
+  if (!icon) {
+    return `<circle cx="${round(x + INDICATOR_OFFSET_X)}" cy="${y + CHIP_HEIGHT / 2}" r="${INDICATOR_RADIUS}" fill="${COLORS.healthy}" />`
+  }
+
+  const iconY = y + (CHIP_HEIGHT - ICON_SIZE) / 2
+  return `<svg x="${round(x + ICON_OFFSET_X)}" y="${iconY}" width="${ICON_SIZE}" height="${ICON_SIZE}" viewBox="${icon.viewBox}" fill="${COLORS.value}" opacity="${ICON_OPACITY}" aria-hidden="true">${icon.body}</svg>`
 }
 
 function renderFooter(options: {

@@ -202,7 +202,6 @@ _Open source projects I contribute to_
 
 ## Archived Projects
 
-- [DebtOS](https://coda.io/@narro/debtos-screenshots) - SaaS startup for Accounts Receivable Management Automation (2019 - 2022) • 2020 Pioneer Startup Competition Winner
 - [Project NextApp](https://projectnext.app) - A hub for programmers to grow and learn together
 
 ---

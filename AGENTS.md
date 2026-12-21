@@ -12,6 +12,8 @@ This repository is Bob Bass's GitHub profile README plus the self-hosted generat
   - `oss-prs.ts` -> `OssPrData` (merged PRs into repos Bob does not own).
   - `npm.ts` -> `NpmData` (per-package download totals and velocity).
   - `engines.ts` -> `EnginesData` (Layerbase engine roster from `registry.layerbase.host/releases.json`).
+  - `yearly.ts` -> `YearlyActivityData` (commits and PRs per year via GitHub search; only the current and previous year are refetched, older years come from the last published `profile-data.json`).
+  - `published.ts` loads the last published `profile-data.json` so fetchers can carry data forward when a live source refuses.
 - `src/cards/` holds one module per card. Each exports a pure `render*(data: ProfileData): string` returning a complete standalone `<svg>`.
 - `todos/TODOS.md` tracks planned enhancements. `todos/README-OTHER.md` holds alternate README content.
 - `output/` is generated and gitignored on `main`; it is the entire content of the `output` branch.
@@ -28,15 +30,15 @@ There is no build step. TypeScript runs directly through `tsx`, and imports carr
 
 ## Cards
 
-**Preserve the GitHub contribution grid during refactors.** Keep the past year of daily squares visible near the top of `README.md`, with weeks as columns, Sunday through Saturday as rows, and GitHub's contribution levels in green. Keep the data fetch, renderer registration, and README image together. Verify the generated grid and its README link after changes. The streak and 31-day activity chart do not replace this calendar.
+**Preserve the GitHub contribution grid during refactors.** Keep the past year of daily squares visible near the top of `README.md`, with weeks as columns, Sunday through Saturday as rows, and GitHub's contribution levels in green. Keep the data fetch, renderer registration, and README image together. Verify the generated grid and its README link after changes. The status header, yearly chart and 31-day activity chart do not replace this calendar.
 
 Registered in `CARD_RENDERERS` in `src/index.ts` and written to `output/`:
 
 | File | Width | Renderer |
 | --- | --- | --- |
-| `header.svg` | 840 | `renderHeader` (data-free, animated typing intro) |
-| `streak-status.svg` | 840 | `renderStreakStatus` |
+| `header.svg` | 840 | `renderStatusHeader` (name, roles, and 90-day status rows for commits, npm and merged PRs) |
 | `contribution-grid.svg` | 840 | `renderContributionGrid` |
+| `yearly-activity.svg` | 840 | `renderYearlyActivity` |
 | `stats.svg` | 410 | `renderStats` |
 | `milestones.svg` | 410 | `renderMilestones` |
 | `npm-downloads.svg` | 840 | `renderNpmDownloads` |

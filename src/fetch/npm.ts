@@ -1,12 +1,11 @@
+import { loadPublishedSlice } from './published.ts'
+
 const DOWNLOADS_RANGE_URL = 'https://api.npmjs.org/downloads/range'
 const VELOCITY_WINDOW_DAYS = 90
 /** The range endpoint silently clamps anything wider than 18 months. */
 const RANGE_CHUNK_DAYS = 540
 /** Bulk (comma-separated) range queries reject anything wider than a year. */
 const BULK_CHUNK_DAYS = 365
-/** Last data CI published, reused when npm refuses a live fetch. */
-const PUBLISHED_DATA_URL =
-  'https://raw.githubusercontent.com/robertjbass/robertjbass/output/profile-data.json'
 /** npm has no download counts before this day. */
 const EARLIEST_DOWNLOAD_DAY = '2015-01-10'
 /** Two empty chunks back to back means the package predates nothing further. */
@@ -46,13 +45,20 @@ export type NpmData = {
   totalDailyAverage: number
   totalProjectedYear: number
   windowDays: number
+  /** Downloads summed across every package, one entry per day of the window. */
+  daily?: NpmDailyTotal[]
+}
+
+export type NpmDailyTotal = {
+  day: string
+  downloads: number
 }
 
 export async function fetchNpmData(): Promise<NpmData> {
   try {
     return await fetchLiveNpmData()
   } catch (error: unknown) {
-    const published = await loadPublishedNpmData()
+    const published = await loadPublishedSlice<NpmData>('npm')
     if (!published) throw error
     const reason = error instanceof Error ? error.message : String(error)
     console.warn(`npm: live fetch failed (${reason}); reusing published totals`)
@@ -93,6 +99,20 @@ async function fetchLiveNpmData(): Promise<NpmData> {
     }
   })
 
+  const dailyTotals = new Map<string, number>()
+  for (const history of histories.values()) {
+    for (const entry of history) {
+      if (entry.day < windowStart) continue
+      dailyTotals.set(
+        entry.day,
+        (dailyTotals.get(entry.day) ?? 0) + entry.downloads,
+      )
+    }
+  }
+  const daily = [...dailyTotals.entries()]
+    .map(([day, downloads]) => ({ day, downloads }))
+    .sort((left, right) => left.day.localeCompare(right.day))
+
   const sorted = [...packages].sort(
     (left, right) => right.allTime - left.allTime,
   )
@@ -109,6 +129,7 @@ async function fetchLiveNpmData(): Promise<NpmData> {
     totalDailyAverage: Math.round(totalDailyAverage * 10) / 10,
     totalProjectedYear: Math.round(totalDailyAverage * 365),
     windowDays: VELOCITY_WINDOW_DAYS,
+    daily,
   }
 }
 
@@ -163,21 +184,6 @@ async function fetchBulkHistories(options: {
   }
 
   return histories
-}
-
-async function loadPublishedNpmData(): Promise<NpmData | null> {
-  try {
-    const response = await fetch(PUBLISHED_DATA_URL, {
-      headers: { 'user-agent': 'robertjbass-profile' },
-    })
-    if (!response.ok) return null
-    const published = (await response.json()) as { npm?: NpmData | null }
-    return published.npm ?? null
-  } catch (error: unknown) {
-    const reason = error instanceof Error ? error.message : String(error)
-    console.warn(`npm: published data unavailable (${reason})`)
-    return null
-  }
 }
 
 async function fetchPackageHistory(options: {

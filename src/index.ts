@@ -3,18 +3,19 @@ import { basename, dirname, resolve } from 'node:path'
 import { renderActivityGraph } from './cards/activity-graph.ts'
 import { renderContributionGrid } from './cards/contribution-grid.ts'
 import { renderEngineRoster } from './cards/engine-roster.ts'
-import { renderHeader } from './cards/header.ts'
 import { renderLanguages } from './cards/languages.ts'
 import { renderMilestones } from './cards/milestones.ts'
 import { renderNpmDownloads } from './cards/npm-downloads.ts'
 import { renderOssScoreboard } from './cards/oss-scoreboard.ts'
 import { renderAllRepoPins } from './cards/repo-pin.ts'
 import { renderStats } from './cards/stats.ts'
-import { renderStreakStatus } from './cards/streak-status.ts'
+import { renderStatusHeader } from './cards/status-header.ts'
+import { renderYearlyActivity } from './cards/yearly-activity.ts'
 import { fetchEnginesData, type EnginesData } from './fetch/engines.ts'
 import { fetchGithubData, type GithubData } from './fetch/github.ts'
 import { fetchNpmData, type NpmData } from './fetch/npm.ts'
 import { fetchOssPrs, type OssPrData } from './fetch/oss-prs.ts'
+import { fetchYearlyActivity, type YearlyActivityData } from './fetch/yearly.ts'
 
 const OUTPUT_DIR = resolve(import.meta.dirname, '..', 'output')
 const README_PATH = resolve(import.meta.dirname, '..', 'README.md')
@@ -22,7 +23,7 @@ const DATA_FILE_NAME = 'profile-data.json'
 const PIN_REFERENCE_PATTERN = /pin-[a-z0-9._-]+\.svg/g
 
 export type ProfileDataWarning = {
-  slice: 'github' | 'ossPrs' | 'npm' | 'engines'
+  slice: 'github' | 'ossPrs' | 'npm' | 'engines' | 'yearly'
   message: string
 }
 
@@ -32,6 +33,7 @@ export type ProfileData = {
   ossPrs: OssPrData | null
   npm: NpmData | null
   engines: EnginesData | null
+  yearly: YearlyActivityData | null
   /** One entry per fetcher that failed; the slice is null when present here. */
   warnings: ProfileDataWarning[]
 }
@@ -39,11 +41,12 @@ export type ProfileData = {
 export async function fetchAll(): Promise<ProfileData> {
   const warnings: ProfileDataWarning[] = []
 
-  const [github, ossPrs, npm, engines] = await Promise.all([
+  const [github, ossPrs, npm, engines, yearly] = await Promise.all([
     failSoft({ slice: 'github', warnings, run: fetchGithubData }),
     failSoft({ slice: 'ossPrs', warnings, run: fetchOssPrs }),
     failSoft({ slice: 'npm', warnings, run: fetchNpmData }),
     failSoft({ slice: 'engines', warnings, run: fetchEnginesData }),
+    failSoft({ slice: 'yearly', warnings, run: fetchYearlyActivity }),
   ])
 
   return {
@@ -52,6 +55,7 @@ export async function fetchAll(): Promise<ProfileData> {
     ossPrs,
     npm,
     engines,
+    yearly,
     warnings,
   }
 }
@@ -88,9 +92,9 @@ export type CardRenderer = {
 }
 
 export const CARD_RENDERERS: CardRenderer[] = [
-  { fileName: 'header.svg', render: () => renderHeader() },
-  { fileName: 'streak-status.svg', render: renderStreakStatus },
+  { fileName: 'header.svg', render: renderStatusHeader },
   { fileName: 'contribution-grid.svg', render: renderContributionGrid },
+  { fileName: 'yearly-activity.svg', render: renderYearlyActivity },
   { fileName: 'stats.svg', render: renderStats },
   { fileName: 'milestones.svg', render: renderMilestones },
   { fileName: 'npm-downloads.svg', render: renderNpmDownloads },
@@ -223,6 +227,7 @@ async function main(): Promise<void> {
       `npm all-time: ${data.npm?.totalAllTime ?? 'n/a'}`,
       `oss merged prs: ${data.ossPrs?.totalMergedPrs ?? 'n/a'}`,
       `engines: ${data.engines?.engineCount ?? 'n/a'}`,
+      `yearly: ${data.yearly?.years.length ?? 'n/a'} years`,
       `svgs written: ${written.length}`,
       `svgs skipped: ${failed.length}`,
       `readme pins missing: ${missingPins.length}`,

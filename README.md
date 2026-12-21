@@ -84,8 +84,6 @@ _Packages I maintain on <a href="https://www.npmjs.com/~bobdotjs">npm</a>_
   </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/robertjbass/robertjbass/output/activity-graph.svg" alt="Contribution activity over the last 31 days" width="840" />
-
 </div>
 
 Mostly TypeScript and Node.js - React, Next.js, Vue, Nuxt, Tailwind, PayloadCMS on the front, PostgreSQL, MySQL, and SQLite behind it, shipped on AWS and Vercel. C# was my first language, and Go, Rust, and Zig are where I spend my curiosity budget.

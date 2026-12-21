@@ -1,6 +1,5 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises'
 import { basename, dirname, resolve } from 'node:path'
-import { renderActivityGraph } from './cards/activity-graph.ts'
 import { renderContributionGrid } from './cards/contribution-grid.ts'
 import { renderEngineRoster } from './cards/engine-roster.ts'
 import { renderLanguages } from './cards/languages.ts'
@@ -101,7 +100,6 @@ export const CARD_RENDERERS: CardRenderer[] = [
   { fileName: 'oss-scoreboard.svg', render: renderOssScoreboard },
   { fileName: 'engine-roster.svg', render: renderEngineRoster },
   { fileName: 'languages.svg', render: renderLanguages },
-  { fileName: 'activity-graph.svg', render: renderActivityGraph },
 ]
 
 /** Everything not written by this run is stale and must not reach the branch. */

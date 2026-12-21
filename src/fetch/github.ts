@@ -27,7 +27,8 @@ const EXCLUDED_LANGUAGES = new Set(['Pug', 'EJS', 'Jade', 'SCSS', 'PLpgSQL'])
 const FEATURED_REPOS = [
   'robertjbass/spindb',
   'robertjbass/hostdb',
-  'robertjbass/hackerlab',
+  'Layerbase-LLC/layerbase-cli',
+  'robertjbass/layerplay',
   'robertjbass/dotport',
   'robertjbass/nodepm-ui',
   'robertjbass/lpgp',

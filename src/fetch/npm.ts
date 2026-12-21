@@ -2,6 +2,11 @@ const DOWNLOADS_RANGE_URL = 'https://api.npmjs.org/downloads/range'
 const VELOCITY_WINDOW_DAYS = 90
 /** The range endpoint silently clamps anything wider than 18 months. */
 const RANGE_CHUNK_DAYS = 540
+/** Bulk (comma-separated) range queries reject anything wider than a year. */
+const BULK_CHUNK_DAYS = 365
+/** Last data CI published, reused when npm refuses a live fetch. */
+const PUBLISHED_DATA_URL =
+  'https://raw.githubusercontent.com/robertjbass/robertjbass/output/profile-data.json'
 /** npm has no download counts before this day. */
 const EARLIEST_DOWNLOAD_DAY = '2015-01-10'
 /** Two empty chunks back to back means the package predates nothing further. */
@@ -44,29 +49,49 @@ export type NpmData = {
 }
 
 export async function fetchNpmData(): Promise<NpmData> {
+  try {
+    return await fetchLiveNpmData()
+  } catch (error: unknown) {
+    const published = await loadPublishedNpmData()
+    if (!published) throw error
+    const reason = error instanceof Error ? error.message : String(error)
+    console.warn(`npm: live fetch failed (${reason}); reusing published totals`)
+    return published
+  }
+}
+
+async function fetchLiveNpmData(): Promise<NpmData> {
   const today = toIsoDay(new Date())
   const windowStart = shiftDay({
     day: today,
     days: -(VELOCITY_WINDOW_DAYS - 1),
   })
 
-  const packages: NpmPackageDownloads[] = []
+  const bulkNames = PACKAGES.filter((name) => !name.startsWith('@'))
+  const histories =
+    bulkNames.length > 1
+      ? await fetchBulkHistories({ names: bulkNames, today })
+      : new Map<string, DailyDownload[]>()
   for (const name of PACKAGES) {
-    const history = await fetchPackageHistory({ name, today })
-    const allTime = sumDownloads(history)
+    if (histories.has(name)) continue
+    histories.set(name, await fetchPackageHistory({ name, today }))
+  }
+
+  const packages = PACKAGES.map((name) => {
+    const history = histories.get(name) ?? []
     const last90Days = sumDownloads(
       history.filter((entry) => entry.day >= windowStart),
     )
     const dailyAverage = last90Days / VELOCITY_WINDOW_DAYS
 
-    packages.push({
+    return {
       name,
-      allTime,
+      allTime: sumDownloads(history),
       last90Days,
       dailyAverage: Math.round(dailyAverage * 10) / 10,
       projectedYear: Math.round(dailyAverage * 365),
-    })
-  }
+    }
+  })
 
   const sorted = [...packages].sort(
     (left, right) => right.allTime - left.allTime,
@@ -90,6 +115,69 @@ export async function fetchNpmData(): Promise<NpmData> {
 type DailyDownload = {
   day: string
   downloads: number
+}
+
+/**
+ * One request per year for every unscoped package at once. npm's bulk
+ * endpoint does not accept scoped names; those go through
+ * `fetchPackageHistory`.
+ */
+async function fetchBulkHistories(options: {
+  names: string[]
+  today: string
+}): Promise<Map<string, DailyDownload[]>> {
+  const { names, today } = options
+  const histories = new Map<string, DailyDownload[]>(
+    names.map((name) => [name, []]),
+  )
+  let end = today
+  let emptyChunks = 0
+
+  while (end >= EARLIEST_DOWNLOAD_DAY && emptyChunks < EMPTY_CHUNK_LIMIT) {
+    const start = maxDay(
+      EARLIEST_DOWNLOAD_DAY,
+      shiftDay({ day: end, days: -(BULK_CHUNK_DAYS - 1) }),
+    )
+    const url = `${DOWNLOADS_RANGE_URL}/${start}:${end}/${names.join(',')}`
+    const response = await fetchWithBackoff(url)
+    if (!response.ok) {
+      throw new Error(
+        `npm bulk downloads ${response.status} for ${start}:${end}. Re-run later; the published totals are reused meanwhile.`,
+      )
+    }
+
+    const payload = (await response.json()) as Record<
+      string,
+      { downloads?: DailyDownload[] } | null
+    >
+    let chunkTotal = 0
+    for (const name of names) {
+      const downloads = payload[name]?.downloads ?? []
+      histories.get(name)?.push(...downloads)
+      chunkTotal += sumDownloads(downloads)
+    }
+    emptyChunks = chunkTotal === 0 ? emptyChunks + 1 : 0
+
+    if (start === EARLIEST_DOWNLOAD_DAY) break
+    end = shiftDay({ day: start, days: -1 })
+  }
+
+  return histories
+}
+
+async function loadPublishedNpmData(): Promise<NpmData | null> {
+  try {
+    const response = await fetch(PUBLISHED_DATA_URL, {
+      headers: { 'user-agent': 'robertjbass-profile' },
+    })
+    if (!response.ok) return null
+    const published = (await response.json()) as { npm?: NpmData | null }
+    return published.npm ?? null
+  } catch (error: unknown) {
+    const reason = error instanceof Error ? error.message : String(error)
+    console.warn(`npm: published data unavailable (${reason})`)
+    return null
+  }
 }
 
 async function fetchPackageHistory(options: {

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="340" viewBox="0 0 840 340" role="img" aria-label="Commits and pull requests by year: 2019 34 commits and 0 pull requests; 2020 882 commits and 26 pull requests; 2021 560 commits and 72 pull requests; 2022 144 commits and 21 pull requests; 2023 35 commits and 32 pull requests; 2024 480 commits and 163 pull requests; 2025 1970 commits and 422 pull requests; 2026 38512 commits and 12001 pull requests">
+<title>Commits and pull requests by year: 2019 34 commits and 0 pull requests; 2020 882 commits and 26 pull requests; 2021 560 commits and 72 pull requests; 2022 144 commits and 21 pull requests; 2023 35 commits and 32 pull requests; 2024 480 commits and 163 pull requests; 2025 1970 commits and 422 pull requests; 2026 38512 commits and 12001 pull requests</title>
+<rect x="0.5" y="0.5" width="839" height="339" rx="10" fill="#0d1117" stroke="#ff6e96" stroke-opacity="0.4" stroke-width="1" />
+<text x="18" y="36" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Commits and pull requests by year</text>
+<text x="18" y="58" fill="#9f9f9f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">38,512 commits and 12,001 pull requests in 2026</text>
+<rect x="646.6" y="27" width="10" height="10" rx="2" fill="#e6edf3" opacity="0.9" />
+<text x="661.6" y="36" fill="#9f9f9f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Commits</text>
+<rect x="725.49" y="27" width="10" height="10" rx="2" fill="#79dafa" opacity="1" />
+<text x="740.49" y="36" fill="#9f9f9f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Pull requests</text>
+<line x1="18" y1="234.5" x2="822" y2="234.5" stroke="#9f9f9f" stroke-width="1" opacity="0.25" />
+<rect x="43.25" y="232" width="22" height="2" rx="2" fill="#e6edf3" opacity="0.9" />
+<text x="68.25" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2019</text>
+<text x="68.25" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">34 commits</text>
+<text x="68.25" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">0 PRs</text>
+<rect x="143.75" y="230.56" width="22" height="3.44" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="171.75" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="168.75" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2020</text>
+<text x="168.75" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">882 commits</text>
+<text x="168.75" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">26 PRs</text>
+<rect x="244.25" y="231.82" width="22" height="2.18" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="272.25" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="269.25" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2021</text>
+<text x="269.25" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">560 commits</text>
+<text x="269.25" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">72 PRs</text>
+<rect x="344.75" y="232" width="22" height="2" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="372.75" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="369.75" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2022</text>
+<text x="369.75" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">144 commits</text>
+<text x="369.75" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">21 PRs</text>
+<rect x="445.25" y="232" width="22" height="2" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="473.25" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="470.25" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2023</text>
+<text x="470.25" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">35 commits</text>
+<text x="470.25" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">32 PRs</text>
+<rect x="545.75" y="232" width="22" height="2" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="573.75" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="570.75" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2024</text>
+<text x="570.75" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">480 commits</text>
+<text x="570.75" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">163 PRs</text>
+<rect x="646.25" y="226.33" width="22" height="7.67" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="674.25" y="232" width="22" height="2" rx="2" fill="#79dafa" opacity="1" />
+<text x="671.25" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2025</text>
+<text x="671.25" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">1,970 commits</text>
+<text x="671.25" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">422 PRs</text>
+<rect x="746.75" y="84" width="22" height="150" rx="2" fill="#e6edf3" opacity="0.9" />
+<rect x="774.75" y="187.26" width="22" height="46.74" rx="2" fill="#79dafa" opacity="1" />
+<text x="771.75" y="256" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" text-anchor="middle">2026</text>
+<text x="771.75" y="276" fill="#9f9f9f" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">38.5k commits</text>
+<text x="771.75" y="292" fill="#79dafa" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" text-anchor="middle">12k PRs</text>
+<text x="18" y="322" fill="#9f9f9f" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" opacity="0.55">Counted with GitHub search across public and private repos. Commits count default branches only.</text>
+</svg>

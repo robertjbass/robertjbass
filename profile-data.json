@@ -1,0 +1,3306 @@
+{
+  "generatedAt": "2026-12-26T18:07:48.160Z",
+  "github": {
+    "login": "robertjbass",
+    "followers": 79,
+    "repoCount": 319,
+    "publicRepoCount": 254,
+    "layerbaseRepoCount": 26,
+    "totalRepoCount": 345,
+    "currentStreakDays": 479,
+    "streakStartDate": "2025-09-03",
+    "lastZeroDate": "2025-09-02",
+    "totalContributionsPastYear": 50759,
+    "totalContributionsAllTime": 62539,
+    "longestStreakDays": 479,
+    "longestStreakStartDate": "2025-09-03",
+    "longestStreakEndDate": "2026-12-25",
+    "dailyCounts": [
+      {
+        "date": "2025-12-26",
+        "count": 9,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2025-12-27",
+        "count": 21,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2025-12-28",
+        "count": 5,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2025-12-29",
+        "count": 40,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2025-12-30",
+        "count": 28,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2025-12-31",
+        "count": 5,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-01",
+        "count": 34,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-02",
+        "count": 13,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-03",
+        "count": 11,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-04",
+        "count": 11,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-05",
+        "count": 5,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-06",
+        "count": 54,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-07",
+        "count": 59,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-08",
+        "count": 25,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-09",
+        "count": 27,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-10",
+        "count": 46,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-11",
+        "count": 28,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-12",
+        "count": 14,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-13",
+        "count": 66,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-14",
+        "count": 111,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-15",
+        "count": 20,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-16",
+        "count": 39,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-17",
+        "count": 29,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-18",
+        "count": 21,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-19",
+        "count": 19,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-20",
+        "count": 74,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-21",
+        "count": 49,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-22",
+        "count": 32,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-23",
+        "count": 141,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-01-24",
+        "count": 72,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-25",
+        "count": 111,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-26",
+        "count": 67,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-27",
+        "count": 48,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-28",
+        "count": 36,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-29",
+        "count": 53,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-30",
+        "count": 14,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-01-31",
+        "count": 31,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-01",
+        "count": 94,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-02",
+        "count": 32,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-03",
+        "count": 53,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-04",
+        "count": 60,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-05",
+        "count": 33,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-06",
+        "count": 36,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-07",
+        "count": 26,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-08",
+        "count": 60,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-09",
+        "count": 20,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-10",
+        "count": 62,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-11",
+        "count": 93,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-12",
+        "count": 62,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-13",
+        "count": 37,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-14",
+        "count": 38,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-15",
+        "count": 67,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-16",
+        "count": 116,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-17",
+        "count": 62,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-18",
+        "count": 37,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-19",
+        "count": 33,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-20",
+        "count": 56,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-21",
+        "count": 89,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-22",
+        "count": 95,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-23",
+        "count": 44,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-24",
+        "count": 76,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-25",
+        "count": 82,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-26",
+        "count": 73,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-27",
+        "count": 129,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-02-28",
+        "count": 97,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-01",
+        "count": 65,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-02",
+        "count": 121,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-03",
+        "count": 126,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-04",
+        "count": 91,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-05",
+        "count": 96,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-06",
+        "count": 90,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-07",
+        "count": 112,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-08",
+        "count": 131,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-09",
+        "count": 163,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-03-10",
+        "count": 160,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-03-11",
+        "count": 64,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-12",
+        "count": 99,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-13",
+        "count": 108,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-14",
+        "count": 79,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-15",
+        "count": 41,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-16",
+        "count": 53,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-17",
+        "count": 93,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-18",
+        "count": 86,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-19",
+        "count": 61,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-20",
+        "count": 74,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-21",
+        "count": 70,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-22",
+        "count": 82,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-23",
+        "count": 98,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-24",
+        "count": 124,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-25",
+        "count": 21,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-26",
+        "count": 13,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-27",
+        "count": 46,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-28",
+        "count": 13,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-29",
+        "count": 46,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-30",
+        "count": 107,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-03-31",
+        "count": 138,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-04-01",
+        "count": 86,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-02",
+        "count": 57,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-03",
+        "count": 68,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-04",
+        "count": 57,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-05",
+        "count": 21,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-06",
+        "count": 12,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-07",
+        "count": 47,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-08",
+        "count": 24,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-09",
+        "count": 55,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-10",
+        "count": 45,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-11",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-12",
+        "count": 67,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-13",
+        "count": 70,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-14",
+        "count": 135,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-15",
+        "count": 72,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-16",
+        "count": 31,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-17",
+        "count": 28,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-18",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-19",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-20",
+        "count": 95,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-21",
+        "count": 68,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-22",
+        "count": 7,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-23",
+        "count": 45,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-24",
+        "count": 105,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-25",
+        "count": 19,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-26",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-27",
+        "count": 17,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-28",
+        "count": 2,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-29",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-04-30",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-01",
+        "count": 3,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-02",
+        "count": 5,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-03",
+        "count": 46,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-04",
+        "count": 2,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-05",
+        "count": 14,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-06",
+        "count": 16,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-07",
+        "count": 20,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-08",
+        "count": 134,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-09",
+        "count": 47,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-10",
+        "count": 18,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-11",
+        "count": 92,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-12",
+        "count": 58,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-13",
+        "count": 68,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-14",
+        "count": 145,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-15",
+        "count": 142,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-16",
+        "count": 215,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-17",
+        "count": 210,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-18",
+        "count": 171,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-19",
+        "count": 176,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-20",
+        "count": 102,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-21",
+        "count": 140,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-22",
+        "count": 108,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-23",
+        "count": 92,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-24",
+        "count": 113,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-25",
+        "count": 86,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-26",
+        "count": 149,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-27",
+        "count": 182,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-05-28",
+        "count": 88,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-29",
+        "count": 112,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-30",
+        "count": 112,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-05-31",
+        "count": 90,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-01",
+        "count": 87,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-02",
+        "count": 99,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-03",
+        "count": 132,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-04",
+        "count": 101,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-05",
+        "count": 209,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-06",
+        "count": 189,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-07",
+        "count": 187,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-08",
+        "count": 227,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-09",
+        "count": 83,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-10",
+        "count": 192,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-11",
+        "count": 134,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-12",
+        "count": 329,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-06-13",
+        "count": 96,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-14",
+        "count": 92,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-15",
+        "count": 235,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-16",
+        "count": 104,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-17",
+        "count": 102,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-18",
+        "count": 122,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-19",
+        "count": 102,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-20",
+        "count": 180,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-21",
+        "count": 145,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-22",
+        "count": 82,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-23",
+        "count": 86,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-24",
+        "count": 144,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-25",
+        "count": 169,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-26",
+        "count": 164,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-27",
+        "count": 138,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-28",
+        "count": 142,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-06-29",
+        "count": 109,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-06-30",
+        "count": 178,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-01",
+        "count": 219,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-02",
+        "count": 230,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-03",
+        "count": 215,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-04",
+        "count": 246,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-05",
+        "count": 37,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-06",
+        "count": 258,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-07",
+        "count": 93,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-08",
+        "count": 85,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-09",
+        "count": 101,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-10",
+        "count": 299,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-07-11",
+        "count": 416,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-07-12",
+        "count": 312,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-07-13",
+        "count": 230,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-14",
+        "count": 147,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-15",
+        "count": 93,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-16",
+        "count": 295,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-07-17",
+        "count": 105,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-18",
+        "count": 151,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-19",
+        "count": 221,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-20",
+        "count": 162,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-21",
+        "count": 158,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-22",
+        "count": 379,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-07-23",
+        "count": 225,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-24",
+        "count": 156,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-25",
+        "count": 77,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-26",
+        "count": 66,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-27",
+        "count": 31,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-28",
+        "count": 98,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-07-29",
+        "count": 191,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-07-30",
+        "count": 370,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-07-31",
+        "count": 222,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-01",
+        "count": 316,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-02",
+        "count": 223,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-03",
+        "count": 164,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-04",
+        "count": 40,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-05",
+        "count": 34,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-06",
+        "count": 41,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-07",
+        "count": 317,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-08",
+        "count": 135,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-09",
+        "count": 70,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-10",
+        "count": 117,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-11",
+        "count": 125,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-12",
+        "count": 137,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-13",
+        "count": 94,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-14",
+        "count": 179,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-15",
+        "count": 136,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-16",
+        "count": 137,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-17",
+        "count": 307,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-18",
+        "count": 297,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-19",
+        "count": 241,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-20",
+        "count": 396,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-21",
+        "count": 58,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-22",
+        "count": 7,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-23",
+        "count": 117,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-24",
+        "count": 80,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-08-25",
+        "count": 486,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-08-26",
+        "count": 492,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-08-27",
+        "count": 226,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-28",
+        "count": 173,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-29",
+        "count": 273,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-08-30",
+        "count": 308,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-08-31",
+        "count": 337,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-09-01",
+        "count": 417,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-09-02",
+        "count": 272,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-03",
+        "count": 161,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-04",
+        "count": 181,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-05",
+        "count": 206,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-06",
+        "count": 140,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-07",
+        "count": 150,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-08",
+        "count": 183,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-09",
+        "count": 247,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-10",
+        "count": 260,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-11",
+        "count": 102,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-12",
+        "count": 72,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-13",
+        "count": 177,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-14",
+        "count": 151,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-15",
+        "count": 116,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-16",
+        "count": 120,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-17",
+        "count": 129,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-18",
+        "count": 205,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-19",
+        "count": 86,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-09-20",
+        "count": 260,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-21",
+        "count": 177,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-22",
+        "count": 143,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-23",
+        "count": 169,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-24",
+        "count": 212,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-25",
+        "count": 169,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-26",
+        "count": 143,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-27",
+        "count": 252,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-28",
+        "count": 173,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-29",
+        "count": 213,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-09-30",
+        "count": 174,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-01",
+        "count": 266,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-02",
+        "count": 181,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-03",
+        "count": 128,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-04",
+        "count": 284,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-10-05",
+        "count": 32,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-06",
+        "count": 6,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-07",
+        "count": 138,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-08",
+        "count": 92,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-09",
+        "count": 30,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-10",
+        "count": 10,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-11",
+        "count": 58,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-12",
+        "count": 495,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-10-13",
+        "count": 240,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-14",
+        "count": 244,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-15",
+        "count": 231,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-16",
+        "count": 404,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-10-17",
+        "count": 221,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-18",
+        "count": 467,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-10-19",
+        "count": 316,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-10-20",
+        "count": 532,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-10-21",
+        "count": 232,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-22",
+        "count": 205,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-23",
+        "count": 199,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-24",
+        "count": 201,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-25",
+        "count": 65,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-26",
+        "count": 221,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-10-27",
+        "count": 401,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-10-28",
+        "count": 547,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-10-29",
+        "count": 279,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-10-30",
+        "count": 117,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-10-31",
+        "count": 108,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-01",
+        "count": 395,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-11-02",
+        "count": 233,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-03",
+        "count": 240,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-04",
+        "count": 322,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-11-05",
+        "count": 249,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-06",
+        "count": 213,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-07",
+        "count": 139,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-08",
+        "count": 181,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-09",
+        "count": 62,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-10",
+        "count": 96,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-11",
+        "count": 81,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-12",
+        "count": 193,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-13",
+        "count": 178,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-14",
+        "count": 181,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-15",
+        "count": 128,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-16",
+        "count": 171,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-17",
+        "count": 133,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-18",
+        "count": 270,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-19",
+        "count": 257,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-20",
+        "count": 345,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-11-21",
+        "count": 258,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-22",
+        "count": 167,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-11-23",
+        "count": 330,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-11-24",
+        "count": 368,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-11-25",
+        "count": 123,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-26",
+        "count": 5,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-27",
+        "count": 1,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-28",
+        "count": 122,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-29",
+        "count": 49,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-11-30",
+        "count": 308,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-01",
+        "count": 229,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-02",
+        "count": 296,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-03",
+        "count": 212,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-04",
+        "count": 241,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-05",
+        "count": 143,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-06",
+        "count": 429,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-12-07",
+        "count": 239,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-08",
+        "count": 359,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-09",
+        "count": 455,
+        "level": "FOURTH_QUARTILE"
+      },
+      {
+        "date": "2026-12-10",
+        "count": 391,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-11",
+        "count": 114,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-12-12",
+        "count": 267,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-13",
+        "count": 307,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-14",
+        "count": 120,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-12-15",
+        "count": 264,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-16",
+        "count": 243,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-17",
+        "count": 330,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-18",
+        "count": 294,
+        "level": "THIRD_QUARTILE"
+      },
+      {
+        "date": "2026-12-19",
+        "count": 189,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-20",
+        "count": 240,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-21",
+        "count": 268,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-22",
+        "count": 45,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-12-23",
+        "count": 220,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-24",
+        "count": 228,
+        "level": "SECOND_QUARTILE"
+      },
+      {
+        "date": "2026-12-25",
+        "count": 31,
+        "level": "FIRST_QUARTILE"
+      },
+      {
+        "date": "2026-12-26",
+        "count": 0,
+        "level": "NONE"
+      }
+    ],
+    "languages": [
+      {
+        "name": "TypeScript",
+        "bytes": 24682837,
+        "share": 0.7598047957072639,
+        "color": "#3178c6",
+        "repoCount": 113
+      },
+      {
+        "name": "CSS",
+        "bytes": 3938287,
+        "share": 0.12123117571418444,
+        "color": "#663399",
+        "repoCount": 77
+      },
+      {
+        "name": "Vue",
+        "bytes": 1114626,
+        "share": 0.03431121715141597,
+        "color": "#41b883",
+        "repoCount": 50
+      },
+      {
+        "name": "Shell",
+        "bytes": 1049001,
+        "share": 0.03229110132282264,
+        "color": "#89e051",
+        "repoCount": 29
+      },
+      {
+        "name": "JavaScript",
+        "bytes": 733405,
+        "share": 0.022576198846011333,
+        "color": "#f1e05a",
+        "repoCount": 138
+      },
+      {
+        "name": "HTML",
+        "bytes": 379364,
+        "share": 0.011677854799214954,
+        "color": "#e34c26",
+        "repoCount": 120
+      },
+      {
+        "name": "C#",
+        "bytes": 225783,
+        "share": 0.006950214280034874,
+        "color": "#7355dd",
+        "repoCount": 10
+      },
+      {
+        "name": "Go",
+        "bytes": 172918,
+        "share": 0.005322885925313555,
+        "color": "#00ADD8",
+        "repoCount": 19
+      },
+      {
+        "name": "Dockerfile",
+        "bytes": 49056,
+        "share": 0.0015100769841900888,
+        "color": "#384d54",
+        "repoCount": 13
+      },
+      {
+        "name": "Python",
+        "bytes": 31842,
+        "share": 0.0009801832870715264,
+        "color": "#3572A5",
+        "repoCount": 10
+      },
+      {
+        "name": "Rust",
+        "bytes": 23752,
+        "share": 0.0007311511034018874,
+        "color": "#dea584",
+        "repoCount": 5
+      },
+      {
+        "name": "Kotlin",
+        "bytes": 16862,
+        "share": 0.0005190581805979549,
+        "color": "#A97BFF",
+        "repoCount": 1
+      },
+      {
+        "name": "PowerShell",
+        "bytes": 10751,
+        "share": 0.00033094499463934366,
+        "color": "#012456",
+        "repoCount": 1
+      },
+      {
+        "name": "Java",
+        "bytes": 10579,
+        "share": 0.0003256503672485924,
+        "color": "#b07219",
+        "repoCount": 2
+      },
+      {
+        "name": "TSQL",
+        "bytes": 9808,
+        "share": 0.00030191689214237587,
+        "color": "#e38c00",
+        "repoCount": 1
+      },
+      {
+        "name": "C++",
+        "bytes": 9619,
+        "share": 0.00029609895855602704,
+        "color": "#f34b7d",
+        "repoCount": 3
+      },
+      {
+        "name": "Elixir",
+        "bytes": 8173,
+        "share": 0.0002515871492128505,
+        "color": "#8847B9",
+        "repoCount": 2
+      },
+      {
+        "name": "C",
+        "bytes": 7371,
+        "share": 0.00022689940986760323,
+        "color": "#555555",
+        "repoCount": 5
+      },
+      {
+        "name": "Lua",
+        "bytes": 2833,
+        "share": 0.00008720743836045584,
+        "color": "#000080",
+        "repoCount": 1
+      },
+      {
+        "name": "Swift",
+        "bytes": 2747,
+        "share": 0.00008456012466508018,
+        "color": "#F05138",
+        "repoCount": 1
+      },
+      {
+        "name": "Svelte",
+        "bytes": 2525,
+        "share": 0.00007772636140492445,
+        "color": "#ff3e00",
+        "repoCount": 1
+      },
+      {
+        "name": "Ruby",
+        "bytes": 1948,
+        "share": 0.00005996473347199716,
+        "color": "#701516",
+        "repoCount": 2
+      },
+      {
+        "name": "Zig",
+        "bytes": 752,
+        "share": 0.000023148603475842848,
+        "color": "#ec915c",
+        "repoCount": 1
+      },
+      {
+        "name": "D",
+        "bytes": 579,
+        "share": 0.00001782319336770347,
+        "color": "#ba595e",
+        "repoCount": 1
+      },
+      {
+        "name": "Perl",
+        "bytes": 194,
+        "share": 0.000005971847173289245,
+        "color": "#0298c3",
+        "repoCount": 1
+      },
+      {
+        "name": "PHP",
+        "bytes": 149,
+        "share": 0.000004586624890825245,
+        "color": "#4F5D95",
+        "repoCount": 1
+      }
+    ],
+    "repos": [
+      {
+        "nameWithOwner": "robertjbass/spindb",
+        "name": "spindb",
+        "owner": "robertjbass",
+        "description": "Run 22 database engines locally without Docker. One CLI to create, branch, back up and clone PostgreSQL, MySQL, MongoDB, Redis and more on macOS, Linux and Windows.",
+        "url": "https://github.com/robertjbass/spindb",
+        "stars": 29,
+        "forks": 1,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "robertjbass/hostdb",
+        "name": "hostdb",
+        "owner": "robertjbass",
+        "description": "Pre-built, checksummed binaries for 22 database engines on macOS, Linux and Windows, plus a typed npm package that resolves versions and download URLs offline.",
+        "url": "https://github.com/robertjbass/hostdb",
+        "stars": 2,
+        "forks": 0,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "Layerbase-LLC/layerbase-cli",
+        "name": "layerbase-cli",
+        "owner": "Layerbase-LLC",
+        "description": "One CLI for local and cloud databases. Build locally with spindb, promote to Layerbase Cloud with your data, and connect without pasting a connection string.",
+        "url": "https://github.com/Layerbase-LLC/layerbase-cli",
+        "stars": 3,
+        "forks": 1,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "robertjbass/layerplay",
+        "name": "layerplay",
+        "owner": "robertjbass",
+        "description": "layerplay: a multitrack guitar looper for Android and iOS",
+        "url": "https://github.com/robertjbass/layerplay",
+        "stars": 1,
+        "forks": 0,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "robertjbass/lpgp",
+        "name": "lpgp",
+        "owner": "robertjbass",
+        "description": "The easiest to use PGP client running locally on your machine packaged with SQLite",
+        "url": "https://github.com/robertjbass/lpgp",
+        "stars": 1,
+        "forks": 0,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "payloadcms/payload",
+        "name": "payload",
+        "owner": "payloadcms",
+        "description": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Payload as a headless CMS or for building powerful applications.",
+        "url": "https://github.com/payloadcms/payload",
+        "stars": 46396,
+        "forks": 4655,
+        "language": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        }
+      },
+      {
+        "nameWithOwner": "MariaDB4j/MariaDB4j",
+        "name": "MariaDB4j",
+        "owner": "MariaDB4j",
+        "description": "MariaDB Embedded in Java JAR",
+        "url": "https://github.com/MariaDB4j/MariaDB4j",
+        "stars": 904,
+        "forks": 181,
+        "language": {
+          "name": "Java",
+          "color": "#b07219"
+        }
+      },
+      {
+        "nameWithOwner": "PostHog/duckgres",
+        "name": "duckgres",
+        "owner": "PostHog",
+        "description": "OLAPostHog Server",
+        "url": "https://github.com/PostHog/duckgres",
+        "stars": 191,
+        "forks": 20,
+        "language": {
+          "name": "Go",
+          "color": "#00ADD8"
+        }
+      }
+    ]
+  },
+  "ossPrs": {
+    "totalMergedPrs": 823,
+    "repoCount": 20,
+    "repos": [
+      {
+        "repo": "robertjbass/spindb",
+        "url": "https://github.com/robertjbass/spindb",
+        "prCount": 484,
+        "recentTitles": [
+          "Release 0.84.6",
+          "fix: ClickHouse dictionary defaults and the OpenSSL 3 message",
+          "Release 0.84.5"
+        ]
+      },
+      {
+        "repo": "robertjbass/hostdb",
+        "url": "https://github.com/robertjbass/hostdb",
+        "prCount": 318,
+        "recentTitles": [
+          "Release hostdb 0.52.3: PostgreSQL 18.6 archives",
+          "Release 0.52.3 checksums for PostgreSQL 18.6",
+          "Release hostdb 0.52.2: rebuilt PostgreSQL archives"
+        ]
+      },
+      {
+        "repo": "davidgasquez/awesome-duckdb",
+        "url": "https://github.com/davidgasquez/awesome-duckdb",
+        "prCount": 2,
+        "recentTitles": [
+          "Update Layerbase entry: DuckDB 2, DuckLake, 18 other engines",
+          "Add Layerbase to Client-Server Setups"
+        ]
+      },
+      {
+        "repo": "payloadcms/payload",
+        "url": "https://github.com/payloadcms/payload",
+        "prCount": 2,
+        "recentTitles": [
+          "fix: handle concurrent autosave write conflicts gracefully",
+          "fix: 'front-end' spelling typo in JSDocs for overrideAccess"
+        ]
+      },
+      {
+        "repo": "tmcpa/claudedirectory",
+        "url": "https://github.com/tmcpa/claudedirectory",
+        "prCount": 2,
+        "recentTitles": [
+          "fix: skill install path (.claude/skills/<name>/SKILL.md) + refresh Layerbase skill",
+          "Add Layerbase managed databases skill"
+        ]
+      },
+      {
+        "repo": "255kb/stack-on-a-budget",
+        "url": "https://github.com/255kb/stack-on-a-budget",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase to database hosting"
+        ]
+      },
+      {
+        "repo": "agoodway/postgresisenough",
+        "url": "https://github.com/agoodway/postgresisenough",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase to hosting providers (+ fix site URL)"
+        ]
+      },
+      {
+        "repo": "alexeyfv/awesome-free-postgres",
+        "url": "https://github.com/alexeyfv/awesome-free-postgres",
+        "prCount": 1,
+        "recentTitles": [
+          "Add layerbase.com"
+        ]
+      },
+      {
+        "repo": "debarshibasak/awesome-paas",
+        "url": "https://github.com/debarshibasak/awesome-paas",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase Workspaces"
+        ]
+      },
+      {
+        "repo": "documentdb/documentdb.github.io",
+        "url": "https://github.com/documentdb/documentdb.github.io",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase DocumentDB articles to blogs"
+        ]
+      },
+      {
+        "repo": "erans/pgsqlite",
+        "url": "https://github.com/erans/pgsqlite",
+        "prCount": 1,
+        "recentTitles": [
+          "Fix schema-drift false positive on SERIAL/AUTOINCREMENT columns"
+        ]
+      },
+      {
+        "repo": "fireship-io/fireship.io",
+        "url": "https://github.com/fireship-io/fireship.io",
+        "prCount": 1,
+        "recentTitles": [
+          "Dart Course Typo"
+        ]
+      },
+      {
+        "repo": "MariaDB4j/MariaDB4j",
+        "url": "https://github.com/MariaDB4j/MariaDB4j",
+        "prCount": 1,
+        "recentTitles": [
+          "Add arm64 binaries for macOS and Linux platforms"
+        ]
+      },
+      {
+        "repo": "onmyway133/blackfriday",
+        "url": "https://github.com/onmyway133/blackfriday",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase: 50% off first month"
+        ]
+      },
+      {
+        "repo": "PostHog/duckgres",
+        "url": "https://github.com/PostHog/duckgres",
+        "prCount": 1,
+        "recentTitles": [
+          "feat: add opt-in file persistence for DuckDB"
+        ]
+      },
+      {
+        "repo": "publicsuffix/list",
+        "url": "https://github.com/publicsuffix/list",
+        "prCount": 1,
+        "recentTitles": [
+          "Add layerbase.tech and app.layerbase.tech (Layerbase, LLC)"
+        ]
+      },
+      {
+        "repo": "ripienaar/free-for-dev",
+        "url": "https://github.com/ripienaar/free-for-dev",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase to the list of free database services"
+        ]
+      },
+      {
+        "repo": "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+        "url": "https://github.com/trungdq88/Awesome-Black-Friday-Cyber-Monday",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase (Tools & Services): 50% off first month"
+        ]
+      },
+      {
+        "repo": "tushargugnani/awesome-black-friday-for-developers",
+        "url": "https://github.com/tushargugnani/awesome-black-friday-for-developers",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase"
+        ]
+      },
+      {
+        "repo": "twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+        "url": "https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals",
+        "prCount": 1,
+        "recentTitles": [
+          "Add Layerbase to Developer Tools"
+        ]
+      }
+    ],
+    "dailyMerged": [
+      {
+        "day": "2026-10-08",
+        "count": 4
+      },
+      {
+        "day": "2026-10-09",
+        "count": 1
+      },
+      {
+        "day": "2026-10-14",
+        "count": 10
+      },
+      {
+        "day": "2026-10-15",
+        "count": 9
+      },
+      {
+        "day": "2026-10-19",
+        "count": 1
+      },
+      {
+        "day": "2026-10-20",
+        "count": 6
+      },
+      {
+        "day": "2026-10-21",
+        "count": 12
+      },
+      {
+        "day": "2026-10-22",
+        "count": 8
+      },
+      {
+        "day": "2026-10-23",
+        "count": 9
+      },
+      {
+        "day": "2026-10-27",
+        "count": 2
+      },
+      {
+        "day": "2026-10-28",
+        "count": 3
+      },
+      {
+        "day": "2026-10-29",
+        "count": 5
+      },
+      {
+        "day": "2026-10-31",
+        "count": 1
+      },
+      {
+        "day": "2026-11-01",
+        "count": 27
+      },
+      {
+        "day": "2026-11-03",
+        "count": 3
+      },
+      {
+        "day": "2026-11-05",
+        "count": 1
+      },
+      {
+        "day": "2026-11-12",
+        "count": 1
+      },
+      {
+        "day": "2026-11-13",
+        "count": 5
+      },
+      {
+        "day": "2026-11-14",
+        "count": 3
+      },
+      {
+        "day": "2026-11-15",
+        "count": 5
+      },
+      {
+        "day": "2026-11-19",
+        "count": 5
+      },
+      {
+        "day": "2026-11-20",
+        "count": 1
+      },
+      {
+        "day": "2026-11-21",
+        "count": 2
+      },
+      {
+        "day": "2026-11-22",
+        "count": 7
+      },
+      {
+        "day": "2026-11-23",
+        "count": 3
+      },
+      {
+        "day": "2026-11-25",
+        "count": 2
+      },
+      {
+        "day": "2026-11-28",
+        "count": 11
+      },
+      {
+        "day": "2026-11-29",
+        "count": 4
+      },
+      {
+        "day": "2026-12-02",
+        "count": 7
+      },
+      {
+        "day": "2026-12-03",
+        "count": 2
+      },
+      {
+        "day": "2026-12-04",
+        "count": 2
+      },
+      {
+        "day": "2026-12-06",
+        "count": 2
+      },
+      {
+        "day": "2026-12-09",
+        "count": 4
+      },
+      {
+        "day": "2026-12-11",
+        "count": 2
+      },
+      {
+        "day": "2026-12-16",
+        "count": 3
+      },
+      {
+        "day": "2026-12-17",
+        "count": 19
+      },
+      {
+        "day": "2026-12-18",
+        "count": 12
+      },
+      {
+        "day": "2026-12-19",
+        "count": 8
+      },
+      {
+        "day": "2026-12-20",
+        "count": 6
+      },
+      {
+        "day": "2026-12-21",
+        "count": 2
+      },
+      {
+        "day": "2026-12-22",
+        "count": 3
+      },
+      {
+        "day": "2026-12-23",
+        "count": 6
+      },
+      {
+        "day": "2026-12-24",
+        "count": 21
+      }
+    ]
+  },
+  "npm": {
+    "packages": [
+      {
+        "name": "spindb",
+        "allTime": 68297,
+        "last90Days": 27906,
+        "dailyAverage": 310.1,
+        "projectedYear": 113174
+      },
+      {
+        "name": "hostdb",
+        "allTime": 43107,
+        "last90Days": 21420,
+        "dailyAverage": 238,
+        "projectedYear": 86870
+      },
+      {
+        "name": "layerbase",
+        "allTime": 9128,
+        "last90Days": 5226,
+        "dailyAverage": 58.1,
+        "projectedYear": 21194
+      },
+      {
+        "name": "ask-chat",
+        "allTime": 4526,
+        "last90Days": 596,
+        "dailyAverage": 6.6,
+        "projectedYear": 2417
+      },
+      {
+        "name": "lpgp",
+        "allTime": 1886,
+        "last90Days": 386,
+        "dailyAverage": 4.3,
+        "projectedYear": 1565
+      },
+      {
+        "name": "nodepm-ui",
+        "allTime": 1300,
+        "last90Days": 251,
+        "dailyAverage": 2.8,
+        "projectedYear": 1018
+      },
+      {
+        "name": "payload-client-query",
+        "allTime": 688,
+        "last90Days": 126,
+        "dailyAverage": 1.4,
+        "projectedYear": 511
+      },
+      {
+        "name": "dotport",
+        "allTime": 584,
+        "last90Days": 140,
+        "dailyAverage": 1.6,
+        "projectedYear": 568
+      },
+      {
+        "name": "redis-view",
+        "allTime": 461,
+        "last90Days": 85,
+        "dailyAverage": 0.9,
+        "projectedYear": 345
+      },
+      {
+        "name": "@layerbase/secrets",
+        "allTime": 418,
+        "last90Days": 111,
+        "dailyAverage": 1.2,
+        "projectedYear": 450
+      },
+      {
+        "name": "dbsdk",
+        "allTime": 238,
+        "last90Days": 54,
+        "dailyAverage": 0.6,
+        "projectedYear": 219
+      }
+    ],
+    "totalAllTime": 130633,
+    "totalLast90Days": 56301,
+    "totalDailyAverage": 625.6,
+    "totalProjectedYear": 228332,
+    "windowDays": 90,
+    "daily": [
+      {
+        "day": "2026-09-28",
+        "downloads": 269
+      },
+      {
+        "day": "2026-09-29",
+        "downloads": 186
+      },
+      {
+        "day": "2026-09-30",
+        "downloads": 424
+      },
+      {
+        "day": "2026-10-01",
+        "downloads": 280
+      },
+      {
+        "day": "2026-10-02",
+        "downloads": 163
+      },
+      {
+        "day": "2026-10-03",
+        "downloads": 158
+      },
+      {
+        "day": "2026-10-04",
+        "downloads": 135
+      },
+      {
+        "day": "2026-10-05",
+        "downloads": 846
+      },
+      {
+        "day": "2026-10-06",
+        "downloads": 289
+      },
+      {
+        "day": "2026-10-07",
+        "downloads": 497
+      },
+      {
+        "day": "2026-10-08",
+        "downloads": 409
+      },
+      {
+        "day": "2026-10-09",
+        "downloads": 462
+      },
+      {
+        "day": "2026-10-10",
+        "downloads": 412
+      },
+      {
+        "day": "2026-10-11",
+        "downloads": 750
+      },
+      {
+        "day": "2026-10-12",
+        "downloads": 184
+      },
+      {
+        "day": "2026-10-13",
+        "downloads": 226
+      },
+      {
+        "day": "2026-10-14",
+        "downloads": 632
+      },
+      {
+        "day": "2026-10-15",
+        "downloads": 923
+      },
+      {
+        "day": "2026-10-16",
+        "downloads": 385
+      },
+      {
+        "day": "2026-10-17",
+        "downloads": 285
+      },
+      {
+        "day": "2026-10-18",
+        "downloads": 392
+      },
+      {
+        "day": "2026-10-19",
+        "downloads": 330
+      },
+      {
+        "day": "2026-10-20",
+        "downloads": 923
+      },
+      {
+        "day": "2026-10-21",
+        "downloads": 1453
+      },
+      {
+        "day": "2026-10-22",
+        "downloads": 883
+      },
+      {
+        "day": "2026-10-23",
+        "downloads": 1223
+      },
+      {
+        "day": "2026-10-24",
+        "downloads": 361
+      },
+      {
+        "day": "2026-10-25",
+        "downloads": 134
+      },
+      {
+        "day": "2026-10-26",
+        "downloads": 237
+      },
+      {
+        "day": "2026-10-27",
+        "downloads": 913
+      },
+      {
+        "day": "2026-10-28",
+        "downloads": 528
+      },
+      {
+        "day": "2026-10-29",
+        "downloads": 809
+      },
+      {
+        "day": "2026-10-30",
+        "downloads": 162
+      },
+      {
+        "day": "2026-10-31",
+        "downloads": 242
+      },
+      {
+        "day": "2026-11-01",
+        "downloads": 1826
+      },
+      {
+        "day": "2026-11-02",
+        "downloads": 363
+      },
+      {
+        "day": "2026-11-03",
+        "downloads": 475
+      },
+      {
+        "day": "2026-11-04",
+        "downloads": 405
+      },
+      {
+        "day": "2026-11-05",
+        "downloads": 530
+      },
+      {
+        "day": "2026-11-06",
+        "downloads": 273
+      },
+      {
+        "day": "2026-11-07",
+        "downloads": 190
+      },
+      {
+        "day": "2026-11-08",
+        "downloads": 354
+      },
+      {
+        "day": "2026-11-09",
+        "downloads": 260
+      },
+      {
+        "day": "2026-11-10",
+        "downloads": 170
+      },
+      {
+        "day": "2026-11-11",
+        "downloads": 147
+      },
+      {
+        "day": "2026-11-12",
+        "downloads": 193
+      },
+      {
+        "day": "2026-11-13",
+        "downloads": 923
+      },
+      {
+        "day": "2026-11-14",
+        "downloads": 303
+      },
+      {
+        "day": "2026-11-15",
+        "downloads": 738
+      },
+      {
+        "day": "2026-11-16",
+        "downloads": 274
+      },
+      {
+        "day": "2026-11-17",
+        "downloads": 200
+      },
+      {
+        "day": "2026-11-18",
+        "downloads": 262
+      },
+      {
+        "day": "2026-11-19",
+        "downloads": 642
+      },
+      {
+        "day": "2026-11-20",
+        "downloads": 473
+      },
+      {
+        "day": "2026-11-21",
+        "downloads": 327
+      },
+      {
+        "day": "2026-11-22",
+        "downloads": 1055
+      },
+      {
+        "day": "2026-11-23",
+        "downloads": 606
+      },
+      {
+        "day": "2026-11-24",
+        "downloads": 250
+      },
+      {
+        "day": "2026-11-25",
+        "downloads": 498
+      },
+      {
+        "day": "2026-11-26",
+        "downloads": 123
+      },
+      {
+        "day": "2026-11-27",
+        "downloads": 1053
+      },
+      {
+        "day": "2026-11-28",
+        "downloads": 1286
+      },
+      {
+        "day": "2026-11-29",
+        "downloads": 656
+      },
+      {
+        "day": "2026-11-30",
+        "downloads": 159
+      },
+      {
+        "day": "2026-12-01",
+        "downloads": 290
+      },
+      {
+        "day": "2026-12-02",
+        "downloads": 760
+      },
+      {
+        "day": "2026-12-03",
+        "downloads": 1028
+      },
+      {
+        "day": "2026-12-04",
+        "downloads": 601
+      },
+      {
+        "day": "2026-12-05",
+        "downloads": 1706
+      },
+      {
+        "day": "2026-12-06",
+        "downloads": 1284
+      },
+      {
+        "day": "2026-12-07",
+        "downloads": 425
+      },
+      {
+        "day": "2026-12-08",
+        "downloads": 283
+      },
+      {
+        "day": "2026-12-09",
+        "downloads": 758
+      },
+      {
+        "day": "2026-12-10",
+        "downloads": 771
+      },
+      {
+        "day": "2026-12-11",
+        "downloads": 1631
+      },
+      {
+        "day": "2026-12-12",
+        "downloads": 598
+      },
+      {
+        "day": "2026-12-13",
+        "downloads": 385
+      },
+      {
+        "day": "2026-12-14",
+        "downloads": 2251
+      },
+      {
+        "day": "2026-12-15",
+        "downloads": 447
+      },
+      {
+        "day": "2026-12-16",
+        "downloads": 540
+      },
+      {
+        "day": "2026-12-17",
+        "downloads": 1701
+      },
+      {
+        "day": "2026-12-18",
+        "downloads": 1750
+      },
+      {
+        "day": "2026-12-19",
+        "downloads": 1299
+      },
+      {
+        "day": "2026-12-20",
+        "downloads": 729
+      },
+      {
+        "day": "2026-12-21",
+        "downloads": 510
+      },
+      {
+        "day": "2026-12-22",
+        "downloads": 597
+      },
+      {
+        "day": "2026-12-23",
+        "downloads": 837
+      },
+      {
+        "day": "2026-12-24",
+        "downloads": 3317
+      },
+      {
+        "day": "2026-12-25",
+        "downloads": 284
+      },
+      {
+        "day": "2026-12-26",
+        "downloads": 0
+      }
+    ]
+  },
+  "engines": {
+    "source": "https://registry.layerbase.host/releases.json",
+    "repository": "robertjbass/hostdb",
+    "engineCount": 22,
+    "versionCount": 117,
+    "engines": [
+      {
+        "name": "clickhouse",
+        "latestVersion": "25.12.3.21",
+        "latestPrerelease": null,
+        "releasedAt": "2026-01-13T23:56:18Z",
+        "versionCount": 1,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64"
+        ]
+      },
+      {
+        "name": "cockroachdb",
+        "latestVersion": "25.4.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-01-26T05:09:51Z",
+        "versionCount": 1,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "couchdb",
+        "latestVersion": "3.5.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-05T19:39:58Z",
+        "versionCount": 2,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "documentdb",
+        "latestVersion": "1.2.0",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-02T19:12:33Z",
+        "versionCount": 2,
+        "platforms": [
+          "linux-arm64",
+          "linux-x64"
+        ]
+      },
+      {
+        "name": "duckdb",
+        "latestVersion": "2.0.1",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:08:45Z",
+        "versionCount": 6,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "ferretdb",
+        "latestVersion": "2.7.0",
+        "latestPrerelease": null,
+        "releasedAt": "2026-01-23T06:17:12Z",
+        "versionCount": 2,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "influxdb",
+        "latestVersion": "3.10.5",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-05T21:33:48Z",
+        "versionCount": 2,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "libsql",
+        "latestVersion": "0.24.32",
+        "latestPrerelease": null,
+        "releasedAt": "2026-03-12T21:13:38Z",
+        "versionCount": 1,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64"
+        ]
+      },
+      {
+        "name": "mariadb",
+        "latestVersion": "13.1.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T17:49:24Z",
+        "versionCount": 17,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "meilisearch",
+        "latestVersion": "1.57.0",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:12:56Z",
+        "versionCount": 4,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "mongodb",
+        "latestVersion": "8.2.12",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-05T19:45:07Z",
+        "versionCount": 9,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "mysql",
+        "latestVersion": "26.10.0.1",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:16:39Z",
+        "versionCount": 11,
+        "platforms": [
+          "darwin-arm64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "postgresql",
+        "latestVersion": "19.0.0",
+        "latestPrerelease": "19.0.0-rc.2",
+        "releasedAt": "2026-11-19T18:57:25Z",
+        "versionCount": 19,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "qdrant",
+        "latestVersion": "1.18.3",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-05T19:37:54Z",
+        "versionCount": 2,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "questdb",
+        "latestVersion": "10.0.1",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-25T06:48:32Z",
+        "versionCount": 3,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "redis",
+        "latestVersion": "8.12.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:47:50Z",
+        "versionCount": 11,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "sqlite",
+        "latestVersion": "3.55.0",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:09:59Z",
+        "versionCount": 4,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "surrealdb",
+        "latestVersion": "2.3.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-01-26T05:30:31Z",
+        "versionCount": 1,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "tigerbeetle",
+        "latestVersion": "0.16.70",
+        "latestPrerelease": null,
+        "releasedAt": "2026-02-16T07:47:07Z",
+        "versionCount": 1,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "typedb",
+        "latestVersion": "3.14.1",
+        "latestPrerelease": null,
+        "releasedAt": "2026-10-23T15:43:50Z",
+        "versionCount": 6,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "valkey",
+        "latestVersion": "9.2.2",
+        "latestPrerelease": null,
+        "releasedAt": "2026-12-17T16:28:02Z",
+        "versionCount": 10,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      },
+      {
+        "name": "weaviate",
+        "latestVersion": "1.38.8",
+        "latestPrerelease": null,
+        "releasedAt": "2026-08-05T19:38:19Z",
+        "versionCount": 2,
+        "platforms": [
+          "darwin-arm64",
+          "darwin-x64",
+          "linux-arm64",
+          "linux-x64",
+          "win32-x64"
+        ]
+      }
+    ]
+  },
+  "yearly": {
+    "years": [
+      {
+        "year": 2016,
+        "commits": 0,
+        "pullRequests": 0
+      },
+      {
+        "year": 2017,
+        "commits": 0,
+        "pullRequests": 0
+      },
+      {
+        "year": 2018,
+        "commits": 0,
+        "pullRequests": 0
+      },
+      {
+        "year": 2019,
+        "commits": 34,
+        "pullRequests": 0
+      },
+      {
+        "year": 2020,
+        "commits": 882,
+        "pullRequests": 26
+      },
+      {
+        "year": 2021,
+        "commits": 560,
+        "pullRequests": 72
+      },
+      {
+        "year": 2022,
+        "commits": 144,
+        "pullRequests": 21
+      },
+      {
+        "year": 2023,
+        "commits": 35,
+        "pullRequests": 32
+      },
+      {
+        "year": 2024,
+        "commits": 480,
+        "pullRequests": 163
+      },
+      {
+        "year": 2025,
+        "commits": 1970,
+        "pullRequests": 422
+      },
+      {
+        "year": 2026,
+        "commits": 38512,
+        "pullRequests": 12001
+      }
+    ]
+  },
+  "warnings": []
+}
